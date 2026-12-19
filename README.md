@@ -1,0 +1,1 @@
+some textures are other mods (like 2) or the normal mindustrys textures but changed a lot like just look at steam gen the only mindustry texture I see is the vault team but its colors have changed

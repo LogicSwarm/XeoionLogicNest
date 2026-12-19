@@ -1,0 +1,20 @@
+{
+ "name": "axeo-mod",
+ "displayName": "Axeon; Planet Mod",
+ "author": "LogicNest",
+ "main": "main.main",
+ "description": 
+ "Adds a new planet and faction for it by LogicNest!
+
+
+ 
+ ------------------| Credits: |------------------
+ 
+ > Harrison - Remade Astro Tier 3 Tank Texture.
+ ",
+ "version": "1",
+ "hidden": false,
+ "minGameVersion": 160.8,
+ "hasScripts": false
+ dependencies: [cosmic-out]
+}
