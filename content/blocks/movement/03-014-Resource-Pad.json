@@ -6,5 +6,7 @@ size: 2
 squareSprite: false
 category: distribution
 requirements: [
-  copper/60
+  11-001-ITEM-celadonite/125
+  11-002-ITEM-iolite/45
+  silicon/15
 ]
