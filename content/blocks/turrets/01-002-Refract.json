@@ -10,7 +10,7 @@ shootSoundVolume: 1.4
 ammoTypes: {
      11-004-ITEM-zinc: { 
       speed: 9
-      damage: 62
+      damage: 70
       width: 11
       height: 11
       type: basicBulletType
@@ -37,7 +37,7 @@ ammoTypes: {
              intervalBullet: {
  type: RailBulletType // RailBulletType // ShrapnelBulletType
  length: 62
- damage: 45
+ damage: 47.5
  hitColor: E88A75
  pierceDamageFactor: 0.8
  hitEffect: hitBulletColor
@@ -55,7 +55,7 @@ ammoTypes: {
         rangeChange: 30
         ammoMultiplier: 1.25
       speed: 4.5
-      damage: 39
+      damage: 44
       width: 10
       height: 10
       type: basicBulletType
@@ -81,7 +81,7 @@ ammoTypes: {
              intervalBullet: {
  type: RailBulletType // RailBulletType // ShrapnelBulletType
  length: 45
- damage: 31
+ damage: 36
  hitColor: 53565c
  trailColor: 53565c
  backColor: 53565c
@@ -99,7 +99,7 @@ ammoTypes: {
       fragOnAbsorb: true
       fragBullet: {
           speed: 6.5
-          damage: 24
+          damage: 29
           width: 8
           height: 9
           type: basicBulletType
@@ -232,7 +232,7 @@ requirements: [
 ]
 shootY: 0.15
 size: 3
-reload: 135
+reload: 140
 recoil: 2.75
 range: 280
 scaledHealth: 135
@@ -240,5 +240,5 @@ rotateSpeed: 2.35
 outlineColor: 0A0C16
 velocityRnd: 0.15
 consumes: {
-    power: 1
+    power: 2
 }
