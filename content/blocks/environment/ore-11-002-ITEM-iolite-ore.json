@@ -1,0 +1,4 @@
+type: oreBlock
+name: Iolite ore
+variants: 3
+itemDrop: 11-002-ITEM-iolite

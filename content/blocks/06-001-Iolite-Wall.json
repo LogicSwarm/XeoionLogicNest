@@ -1,0 +1,12 @@
+type: wall
+    requirements: [
+11-001-ITEM-celadonite/8
+]
+description: Takes damage from enemy bullets so your factories stay undamaged.
+health: 600
+size: 1
+squareSprite: false
+name: Celadonite Wall
+category: defense
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.75

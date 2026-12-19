@@ -1,0 +1,12 @@
+type: Sorter
+invert: true
+name: Opposite Reader
+description: Items that input the sorter that are the diffrent pass forward.
+category: distribution
+requirements: [
+  11-001-ITEM-celadonite/2
+  11-002-ITEM-iolite/2
+]
+researchCostMultiplier: 0.5
+research: 03-009-Celadonite-Underflow
+researchCostMultiplier: 0.5

@@ -1,0 +1,10 @@
+type: UnitCargoUnloadPoint
+name: Resource Pad
+description: Acts like a landing pad for Cargo drones, they will bring the resources that are on the filter.
+itemCapacity: 125
+size: 2
+squareSprite: false
+category: distribution
+requirements: [
+  copper/60
+]

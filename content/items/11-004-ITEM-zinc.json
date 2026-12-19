@@ -1,0 +1,10 @@
+name: Zinc
+description: "Used in conductive wire and turret control chips, used in factories too."
+hardness: 0
+cost: 0.5
+alwaysUnlocked: false
+color: E88A75
+explosiveness: 0.35
+flammability: 0.2
+hiddenOnPlanets: [serpulo, erekir]
+research: 07-003-Sand-Kiln

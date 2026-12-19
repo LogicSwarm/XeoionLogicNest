@@ -1,0 +1,43 @@
+type: GenericCrafter
+name: "Silicon Fusion Chamber"
+description: "Turns the common iolite and sand into a useful resource."
+size: 3
+itemCapacity: 25
+health: 470
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/100
+  11-002-ITEM-iolite/120
+  11-004-ITEM-zinc/20
+]
+category: "crafting"
+craftEffect: railTrail
+outputItem: silicon/3
+craftTime: 70
+hasPower: true
+hasLiquids: false
+ambientSound: loopSmelter
+ambientSoundVolume: 0.15
+consumes: {
+    items: [
+        sand/3 //sans *insert toby fox
+    11-002-ITEM-iolite/2 
+    ]
+    power: 1.3
+}
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawArcSmelt
+    color: ffef99
+}
+{
+    type: DrawRegion
+    suffix: -top
+}
+]

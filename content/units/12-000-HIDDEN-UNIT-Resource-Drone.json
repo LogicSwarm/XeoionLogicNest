@@ -1,0 +1,36 @@
+type: tether
+flying: true
+speed: 4.5
+rotateSpeed: 7
+controller: CargoAI
+isEnemy: false
+logicControllable: false
+allowedInPayloads: false
+playerControllable: false
+payloadCapacity: 0
+outlineColor: 00000000
+drag: 0.05
+accel: 0.1
+engineSize: 1
+itemCapacity: 65
+name: Firefly
+description: how did you get here?
+health: 45
+hitSize: 7.5
+hittable: false
+targetable: false
+hidden: true
+engines: [
+  {
+    x: 4.2
+    y: -5.8
+    rotation: -45
+    radius: 1.6
+  }
+  {
+    x: -4.2
+    y: -5.8
+    rotation: 225
+    radius: 1.6
+  }
+]

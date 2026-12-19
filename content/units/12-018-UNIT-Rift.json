@@ -1,0 +1,70 @@
+type: mech
+canBoost: true
+targetAir: false
+BoostMultipliter: 50
+speed: 0.6
+hitSize: 8.5
+isEnemy: false
+name: Rift
+description: Ground troop that can expand into a flying unit.
+health: 780
+armor: 1
+mineFloor: false
+mineWalls: false
+alwaysUnlocked: true
+outlineColor: 0A0C16
+weapons: [
+  {
+    name: 12-018-UNIT-Rift-cannon
+    x: 0
+    y: 0
+    mirror: true
+    top: false
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: casing2
+    heatColor: Color.red
+    shootSound: shootAvert
+    shootSoundVolume: 2.25
+    despawnSound: none
+    shootY: 4.5
+    shootX: 4.5
+    inaccuracy: 3
+    reload: 60
+    bullet: {
+      speed: 15
+      collidesAir: false
+      width: 10
+      height: 12
+      type: ArtilleryBulletType
+      lifetime: 11.6
+      sprite: missile-large
+      lightning: 2
+      lightningLength: 6
+      lightningColor: e9c351
+      lightningDamage: 5
+      despawnSound: shockBullet
+      collidesTiles: false
+      trailChance: 0.09
+      trailLength: 7
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: e9c350b9
+      frontColor: fffffff
+      lightColor: ababab
+      trailColor: e9c350
+      hitColor: e9c350
+      weaveMag: 1.65
+      weaveScale: 1.25
+      splashDamageRadius: 18
+      splashDamage: 15
+
+      trailEffect: colorSpark
+      trailRotation: true
+      trailInterval: 3
+    }
+  }
+]

@@ -1,0 +1,14 @@
+type: Router
+name: Gateway
+description: Splits input(s) from anyside.
+size: 1
+speed: 9
+health: 120
+requirements: [
+  11-001-ITEM-celadonite/2
+]
+category: distribution
+itemCapacity: 3
+researchCostMultiplier: 0.5
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.5

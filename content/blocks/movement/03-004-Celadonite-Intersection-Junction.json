@@ -1,0 +1,12 @@
+type: Junction
+name: Intersection
+description: Where 2 belts cross.
+size: 1
+speed: 25
+requirements: [
+  11-001-ITEM-celadonite/2
+]
+category: distribution
+researchCostMultiplier: 0.5
+research: 03-001-Celadonite-Duct
+researchCostMultiplier: 0.5

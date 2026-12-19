@@ -1,0 +1,8 @@
+name: Celadonite
+description: "Used in most structure's building."
+hardness: 1
+cost: 0.5
+alwaysUnlocked: true
+color: 4D5896
+hiddenOnPlanets: [serpulo, erekir]
+research: 09-006-core-obelisk

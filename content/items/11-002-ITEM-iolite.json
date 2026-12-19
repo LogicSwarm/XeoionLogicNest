@@ -1,0 +1,8 @@
+name: Iolite
+description: "Dull green stone like resource."
+hardness: 1
+cost: 0.5
+alwaysUnlocked: false
+color: 5D8D86
+hiddenOnPlanets: [serpulo, erekir]
+research: 11-001-ITEM-celadonite

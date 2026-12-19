@@ -1,0 +1,10 @@
+type: Sorter
+name: Reader
+description: Items that input the sorter that are the same pass forward.
+category: distribution
+requirements: [
+  11-001-ITEM-celadonite/3
+]
+researchCostMultiplier: 0.5
+research: 03-008-Celadonite-Overflow
+researchCostMultiplier: 0.5

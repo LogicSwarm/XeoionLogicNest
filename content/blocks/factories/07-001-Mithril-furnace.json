@@ -1,0 +1,41 @@
+type: GenericCrafter
+name: "Levitite Smelter"
+description: "Refines Levitite from celadonite and Iolite"
+size: 2
+itemCapacity: 40
+health: 250
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/60
+  11-002-ITEM-iolite/45
+  11-004-ITEM-zinc/5
+]
+category: "crafting"
+craftEffect: smeltsmoke
+outputItem: 11-007-ITEM-levitite/1
+craftTime: 50
+hasPower: true
+hasLiquids: false
+ambientSound: loopSmelter
+ambientSoundVolume: 0.065
+consumes: {
+    items: [
+        11-001-ITEM-celadonite/2
+    11-002-ITEM-iolite/1 
+    ]
+    power: 0.9
+}
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawFlame
+    color: ffef99
+}
+]
+research: 07-003-Sand-Kiln
+researchCostMultiplier: 0.25

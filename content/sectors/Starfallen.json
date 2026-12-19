@@ -1,0 +1,8 @@
+localizedName: Starfallen
+description: The uprising of sharded on Atrox starts here, defend against waves and research the basics.
+planet: axeon
+sector: 35
+difficulty: 1
+alwaysUnlocked: true
+research: 09-006-core-obelisk
+captureWave: 15

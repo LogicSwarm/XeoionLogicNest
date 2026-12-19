@@ -1,0 +1,21 @@
+type: BeamNode
+name: Power Transfer
+description: Moves power over a short ranged laser.
+health: 25
+size: 1
+squareSprite: false
+category: power
+hasLiquids: false
+requirements: [
+  11-004-ITEM-zinc/1
+  11-002-ITEM-iolite/2
+]
+consumesPower: true
+outputsPower: true
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.0555
+range: 5
+crushFragile: true
+    consumes: {
+        powerBuffered: 5
+    }

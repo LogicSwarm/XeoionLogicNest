@@ -1,0 +1,18 @@
+type: ArmoredConduit
+requirements: [
+  11-001-ITEM-celadonite/1
+  11-002-ITEM-iolite/2
+]
+size: 1
+health: 90
+liquidCapacity: 50
+liquidPressure: 1.0035
+name: Distribution Duct
+underBullets: true
+description: Quickly moves liquids.
+solid: false
+category: liquid
+research: 09-006-core-obelisk
+researchCostMultiplier: 1.25
+bridgeReplacement: 04-002-iolite-distribution-Bridge
+junctionReplacement: 04-002-iolite-liquid-junction

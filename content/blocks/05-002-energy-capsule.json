@@ -1,0 +1,17 @@
+type: battery
+consumes: {
+        powerBuffered: 5000
+    }
+    requirements: [
+  11-004-ITEM-zinc/5
+  11-002-ITEM-iolite/3
+]
+description: Stores energy for later use.
+health: 190
+size: 1
+squareSprite: true
+name: Energy Capsule
+category: power
+baseExplosiveness: 0.75
+research: 05-001-Power-station-power-node
+researchCostMultiplier: 0.5

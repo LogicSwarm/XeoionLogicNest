@@ -1,0 +1,10 @@
+name: Levitite
+description: "Pink floating crystal."
+hardness: 0
+radioactivity: 0.05
+explosiveness: 0.15
+cost: 0.7
+alwaysUnlocked: false
+color: FECCCD
+hiddenOnPlanets: [serpulo, erekir]
+research: 07-001-Mithril-furnace

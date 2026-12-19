@@ -1,0 +1,22 @@
+type: LiquidBridge
+researchCostMultiplier: 0.9
+requirements: [
+  11-001-ITEM-celadonite/2
+  11-002-ITEM-iolite/6
+]
+size: 1
+health: 145
+fadeIn: false
+moveArrows: true
+squareSprite: false
+hasPower: false
+liquidCapacity: 75
+noAcceptDisabled: true
+name: Distribution Bridge
+description: Long range duct that can cross over gaps and other blocks.
+underBullets: false
+solid: false
+category: liquid
+floating: true
+range: 4
+research: 04-001-iolite-distribution-router

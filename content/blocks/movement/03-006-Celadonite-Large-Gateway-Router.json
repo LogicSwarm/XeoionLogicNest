@@ -1,0 +1,16 @@
+type: Router
+name: Large Gateway
+description: A Large router that splits input(s) from anyside.
+size: 3
+speed: 11
+health: 390
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/20
+  11-002-ITEM-iolite/5
+]
+category: distribution
+itemCapacity: 10
+researchCostMultiplier: 0.6
+research: 03-005-Celadonite-Gateway-Router
+researchCostMultiplier: 0.5

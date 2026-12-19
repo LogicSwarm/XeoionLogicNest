@@ -1,0 +1,21 @@
+type: WallCrafter
+name: Wall Breach
+tier: 2
+description: Breaches the walls of the sector for sand.
+drillTime: 130
+attribute: sand // SANS UNDERTALE???
+health: 200
+itemCapacity: 20
+size: 2
+squareSprite: false
+category: production
+hasLiquids: false
+output: sand
+requirements: [
+  11-001-ITEM-celadonite/15
+  11-002-ITEM-iolite/10
+]
+ambientSound: loopDrill
+ambientSoundVolume: 0.04
+research: 02-001-Mithril-drill
+researchCostMultiplier: 0.7

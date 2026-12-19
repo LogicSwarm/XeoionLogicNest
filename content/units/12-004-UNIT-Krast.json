@@ -1,0 +1,72 @@
+type: legs
+legCount: 4
+legLength: 8.6
+legSpeed: 0.25
+legForwardScl: 0.1
+legMoveSpace: 0.9
+hovering: true
+targetAir: false
+speed: 0.8
+hitSize: 8.25
+isEnemy: false
+buildSpeed: 1
+drag: 0.45
+groundLayer: 60
+name: Krast
+description: Small support class mech; slows enemies with it's low damage shots and heals slowly.
+health: 650
+armor: 1
+mineFloor: false
+mineWalls: false
+itemCapacity: 50
+alwaysUnlocked: true
+commands: [move, repair, rebuild, assist]
+outlineColor: 00000000
+abilities: [
+  {
+    type: RegenAbility
+    percentAmount: 0.013333333333333333333333333
+  }
+]
+weapons: [
+  {
+    x: 0
+    y: 0
+    mirror: false
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootLaser
+    shootSoundVolume: 2.25
+    shootY: 0
+    reload: 45
+    bullet: {
+      speed: 25
+      damage: 12
+      collidesAir: false
+      collidesTeam: true
+      healPercent: 6
+      width: 0
+      height: 0
+      type: basicBulletType
+      lifetime: 6
+      homingPower: 0.085
+      status: slow
+      statusDuration: 105
+      trailEffect: disperseTrail
+      trailChance: 0.56
+      trailLength: 4
+      buildingDamageMultiplier: 2.5
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 2
+      despawnEffect: disperseTrail
+      backColor: 84F491
+      frontColor: 84F491
+      lightColor: ababab
+      trailColor: 84F491
+      hitColor: 84F491
+            trailRotation: true
+    }
+  }
+]

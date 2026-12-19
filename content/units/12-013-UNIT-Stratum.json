@@ -1,0 +1,157 @@
+type: hover
+speed: 2.15
+rotateSpeed: 4.5
+accel: 0.07
+hitSize: 11
+isEnemy: false
+faceTarget: true
+hovering: true
+canDrown: false
+buildSpeed: 0
+drag: 0.08
+groundLayer: 50
+engineSize: 2
+engineOffset: 6.7
+shadowElevation: 0.1
+moveSound: loopExtract
+moveSoundVolume: 0.25
+moveSoundPitchMin: 0.7
+moveSoundPitchMax: 1.5
+name: Stratum
+description: A quick hover unit that fires a stream of homing bullets, automaticly and a center railgun.
+health: 560
+armor: 2
+useEngineElevation: false
+mineFloor: false
+mineWalls: false
+itemCapacity: 0
+alwaysUnlocked: true
+outlineColor: 00000000
+abilities: [
+  {
+    type: MoveEffectAbility
+    teamColor: true
+    effect: missileTrailShort
+    x: 0
+    y: -6.6
+    interval: 4
+    minVelocity: 0.5
+  }
+]
+parts: [
+  {
+    type: HoverPart
+    x: 5.25
+    y: -1.5
+    mirror: true
+    radius: 4
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    sides: 6
+    color: C584AE
+  }
+]
+weapons: [
+  {
+    name: 12-013-UNIT-Stratum-weapon
+    x: 0
+    y: 1
+    mirror: false
+    rotate: false
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootSpectre
+    shootSoundVolume: 0.55
+    shootY: 3.35
+    reload: 65
+    parts: [{
+suffix: -rings
+under: true
+moveY: -0.5
+moveX: -1
+moveRot: -15
+progress: recoil
+mirror: true
+}]
+    shoot: {
+      shots: 2
+      shotDelay: 45
+    }
+    bullet: {
+      speed: 10
+      damage: 14
+      width: 10
+      height: 13
+      type: basicBulletType
+      lifetime: 12
+      trailEffect: shootSmokeSquareSparse
+      trailChance: 0.25
+      trailLength: 2.5
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: colorSpark
+      pierceCap: 1
+      despawnEffect: colorSpark
+      backColor: D16195
+      frontColor: ffffff
+      lightColor: ababab
+      trailColor: D16195
+      hitColor: D16195
+            trailRotation: true
+    }
+  }
+
+  {
+    name: 12-013-UNIT-Stratum-weapon2
+    x: 3
+    y: 2
+    mirror: true
+    inaccuracy: 5
+    baseRotation: 45
+    shootCone: 270
+    rotate: false
+    controllable: false
+    continuous: false
+    autoTarget: true
+    alwaysContinuous: false
+    alternate: false
+    ejectEffect: none
+    shootSound: shootCyclone
+    shootSoundVolume: 0.25
+    shootY: 1
+    reload: 45
+    shoot: {
+      shots: 3
+      shotDelay: 5
+    }
+    bullet: {
+      speed: 5
+      sprite: large-bomb
+      damage: 7
+      width: 10
+      height: 10
+      type: basicBulletType
+      collidesAir: false
+      lifetime: 20
+      homingDelay: 5
+      homingPower: 1
+      trailEffect: colorSpark
+      trailChance: 0
+      trailLength: 3
+      buildingDamageMultiplier: 0.75
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 1
+      despawnEffect: none
+      backColor: D16195
+      frontColor: ffffff
+      lightColor: ababab
+      trailColor: D16195
+      hitColor: D161959b
+            trailRotation: true
+            spin: 4
+    }
+  }
+]

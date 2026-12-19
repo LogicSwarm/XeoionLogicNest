@@ -1,0 +1,110 @@
+type: tank
+speed: 0.85
+hitSize: 10
+isEnemy: false
+faceTarget: false
+omniMovement: false
+rotateSpeed: 2
+treadPullOffset: 6
+treadRects: [
+  {
+    x: 8
+    y: -28.75
+    width: 12
+    height: 54
+  }
+]
+buildSpeed: 0
+drag: 0.5
+groundLayer: 45
+name: Dox
+description: Small quick tank with twin weapons that cause small knockback to the small ground unit :3 !
+health: 750
+armor: 7
+mineFloor: false
+mineWalls: false
+itemCapacity: 0
+alwaysUnlocked: true
+outlineColor: 00000000
+abilities: [
+{
+  type: SuppressionFieldAbility
+  range: 80
+  color: 00000000
+  particles: 0
+  y: 2.75
+}
+]
+weapons: [
+  {
+    name: 12-009-UNIT-Dox-turret
+    x: 0
+    y: 0
+    mirror: false
+    rotate: true
+    rotateSpeed: 4
+    continuous: false
+    top: true
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootArc
+    shootSoundVolume: 0.8
+    shootY: 3.35
+    reload: 75
+    shoot: {
+      shots: 2
+      shotDelay: 14
+      type: ShootAlternate
+      spread: 2
+    }
+    bullet: {
+      speed: 13
+      damage: 22
+      sprite: missile-large
+      recoil: 0.25
+      width: 6
+      height: 10
+      type: basicBulletType
+      lifetime: 9
+      trailEffect: none
+      trailChance: 0
+      trailLength: 6
+      buildingDamageMultiplier: 1.1
+      pierceArmor: false
+      hitEffect: disperseTrail
+      pierceCap: 1
+      despawnEffect: disperseTrail
+      backColor: BF92F9
+      frontColor: BF92F9
+      lightColor: ababab
+      trailColor: BF92F9
+      hitColor: BF92F9
+      fragBullets: 1
+      fragRandomSpread: 5
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+          speed: 6
+          damage: 9
+          width: 6
+          height: 9
+          type: basicBulletType
+          lifetime: 10
+          trailEffect: none
+          trailChance: 0
+          trailLength: 3
+          buildingDamageMultiplier: 1
+          pierceArmor: false
+          pierceCap: 1
+          hitEffect: none
+          despawnEffect: none
+          backColor: BF92F9
+          frontColor: BF92F9
+          lightColor: 00000000
+          trailColor: BF92F9
+          hitColor: BF92F9
+                trailRotation: true
+      }
+    }
+  }
+]

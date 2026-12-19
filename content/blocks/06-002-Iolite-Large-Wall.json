@@ -1,0 +1,12 @@
+type: wall
+    requirements: [
+11-001-ITEM-celadonite/30
+]
+description: Takes damage from enemy bullets so your factories stay undamaged.
+health: 2400
+size: 2
+squareSprite: false
+name: Large Celadonite Wall
+category: defense
+research: 06-001-Iolite-Wall
+researchCostMultiplier: 0.5

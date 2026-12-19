@@ -1,0 +1,16 @@
+type: DuctBridge
+name: Belt Bridge
+description: Long range belt that can cross over gaps and other blocks.
+health: 150
+size: 1
+requirements: [
+  11-001-ITEM-celadonite/15
+  11-002-ITEM-iolite/7
+] 
+category: distribution
+squareSprite: false
+range: 6
+speed: 5
+researchCostMultiplier: 0.5
+research: 03-004-Celadonite-Intersection-Junction
+researchCostMultiplier: 0.5

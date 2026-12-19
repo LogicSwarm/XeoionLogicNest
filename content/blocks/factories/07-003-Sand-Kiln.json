@@ -1,0 +1,50 @@
+type: GenericCrafter
+name: "Slag Pulverizer"
+description: "Glues slag to sand in a slow process."
+size: 2
+itemCapacity: 30
+health: 270
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/70
+  11-002-ITEM-iolite/50
+]
+category: "crafting"
+craftEffect: pulverize
+outputItem: 11-004-ITEM-zinc/1
+craftTime: 140
+hasPower: false
+hasLiquids: true
+ambientSound: loopSmelter
+ambientSoundVolume: 0.065
+consumes: {
+    items: [
+        sand/2
+    ]
+    liquids: [
+        slag/0.4
+    ]
+}
+drawer: [
+{
+type: DrawDefault
+}
+{
+type: DrawFade
+suffix: -gloww
+alpha: 6
+scale: 0
+}
+{
+    type: DrawRegion
+    suffix: -blade
+    rotateSpeed: 4.5
+    rotation: 0
+}
+{
+    type: DrawRegion
+    suffix: -top
+}
+]
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.5

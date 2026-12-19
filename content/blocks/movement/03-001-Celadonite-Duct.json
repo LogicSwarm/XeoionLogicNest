@@ -1,0 +1,13 @@
+type: duct
+Category: distribution
+name: Belt
+description: Quickly moves items.
+health: 85
+speed: 6.25
+requirements: [
+  11-001-ITEM-celadonite/1
+]
+bridgeReplacement: 03-007-Celadonite-Bridge
+junctionReplacement: 03-004-Celadonite-Intersection-Junction
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.25

@@ -1,0 +1,15 @@
+type: LiquidJunction
+researchCostMultiplier: 1
+requirements: [
+  11-001-ITEM-celadonite/2
+  11-002-ITEM-iolite/4
+]
+size: 1
+health: 120
+liquidCapacity: 50
+name: Distribution Intersection
+description: Where 2 ducts cross.
+underBullets: true
+solid: false
+category: liquid
+research: 04-001-iolite-distribution-router

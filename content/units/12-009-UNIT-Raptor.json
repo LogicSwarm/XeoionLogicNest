@@ -1,0 +1,93 @@
+type: tank
+speed: 0.75
+hitSize: 15.25
+isEnemy: false
+faceTarget: false
+omniMovement: false
+rotateSpeed: 1.6
+treadPullOffset: 5
+treadRects: [
+  {
+    x: 14
+    y: -35
+    width: 12
+    height: 70
+  }
+]
+buildSpeed: 0
+drag: 0.5
+groundLayer: 45
+name: Raptor
+description: Shoots 3 priercing bullets.
+health: 2150
+armor: 9
+mineFloor: false
+mineWalls: false
+itemCapacity: 0
+alwaysUnlocked: true
+outlineColor: 00000000
+abilities: [
+{
+  type: SuppressionFieldAbility
+  range: 100
+  color: 00000000
+  particles: 0
+  y: 1
+}
+]
+weapons: [
+  {
+    name: 12-009-UNIT-Raptor-weapon
+    x: 0
+    y: -0.95
+    mirror: false
+    rotate: true
+    rotateSpeed: 1.75
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: casing2
+    heatColor: Color.red
+    shootSound: shootSmite
+    shootSoundVolume: 0.55
+    shootY: 3.35
+    reload: 225
+    parts: [{
+suffix: -wwblades
+under: true
+moveY: -1.75
+moveX: 1
+moveRot: -15
+progress: recoil
+mirror: true
+}]
+    shoot: {
+      shots: 3
+      shotDelay: 21
+    }
+    bullet: {
+      speed: 15
+      damage: 83
+      sprite: missile-large
+      status: shocked
+      statusDuration: 120
+      width: 12
+      height: 8
+      type: basicBulletType
+      lifetime: 10.5
+      trailEffect: disperseTrail
+      trailChance: 0.25
+      trailLength: 2.5
+      buildingDamageMultiplier: 1.55
+      pierceArmor: false
+      hitEffect: shootSmokeSquareSparse
+      pierceCap: 2
+      despawnEffect: hitBulletColor
+      backColor: BF92F9
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: BF92F9
+      hitColor: BF92F9
+            trailRotation: true
+    }
+  }
+]

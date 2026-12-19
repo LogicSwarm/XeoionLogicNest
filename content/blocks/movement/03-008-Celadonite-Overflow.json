@@ -1,0 +1,11 @@
+type: OverflowGate
+name: Overflow Gate
+description: Gateway that doesn't allow side outputs unless the front is blocked.
+category: distribution
+requirements: [
+  11-001-ITEM-celadonite/2
+  11-002-ITEM-iolite/5
+]
+researchCostMultiplier: 0.5
+research: 03-005-Celadonite-Gateway-Router
+researchCostMultiplier: 0.5

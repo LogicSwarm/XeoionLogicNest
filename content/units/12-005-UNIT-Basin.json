@@ -1,0 +1,124 @@
+type: legs
+legCount: 4
+legLength: 14
+legSpeed: 0.2
+legForwardScl: 0.09
+legMoveSpace: 0.8
+hovering: true
+speed: 1
+hitSize: 12
+isEnemy: false
+buildSpeed: 1.25
+drag: 0.5
+groundLayer: 60
+name: Basin
+description: Tier 2 mech with duo side guns and a healing laser.
+health: 1800
+armor: 7
+mineSpeed: 2
+mineTier: 1
+mineFloor: true
+mineWalls: true
+itemCapacity: 80
+alwaysUnlocked: true
+commands: [move, repair, rebuild, assist, mine]
+outlineColor: 0A0C1600
+abilities: [
+  {
+    type: RegenAbility
+    percentAmount: 0.013333333333333333333333333
+  }
+  {
+    type: ShieldArcAbility
+    regen: 0.1
+    cooldown: 6600
+    max: 200
+    radius: 15
+    width: 3
+    angle: 120
+    whenShooting: true
+  }
+]
+weapons: [
+  {
+    type: RepairBeamWeapon
+    x: 0
+    y: 1
+    mirror: false
+    beamWidth: 0.6
+    repairSpeed: 1.8
+    bullet: {
+     maxRange: 80
+    }
+  }
+  {
+    name: 12-005-UNIT-Basin-weppon
+    x: -6.5
+    y: 1
+    mirror: true
+    continuous: false
+    top: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootHorizon
+    shootSoundVolume: 6.75
+    shootY: 0
+    reload: 80
+    shoot: {
+      shots: 2
+      shotDelay: 7
+    }
+    bullet: {
+      speed: 15
+      damage: 50
+      collidesTeam: true
+      healPercent: 8.75
+      width: 3
+      height: 5
+      type: basicBulletType
+      lifetime: 11
+      homingPower: 0.09
+      trailEffect: disperseTrail
+      trailChance: 0.6
+      trailLength: 5
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 1
+      despawnEffect: disperseTrail
+      backColor: 84F491
+      frontColor: 84F491
+      lightColor: ababab
+      trailColor: 84F491
+      hitColor: 84F491
+      fragBullets: 2
+      fragRandomSpread: 60
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+          speed: 8
+          damage: 12
+          collidesTeam: true
+          healPercent: 0.1
+          width: 2
+          height: 4
+          type: basicBulletType
+          lifetime: 16
+          trailEffect: disperseTrail
+          trailChance: 0.2
+          trailLength: 2
+          buildingDamageMultiplier: 0.5
+          pierceArmor: false
+          pierceCap: 1
+          hitEffect: none
+          despawnEffect: none
+          backColor: 84F491
+          frontColor: 84F491
+          lightColor: 898989
+          trailColor: 84F491
+          hitColor: 84F491
+                trailRotation: true
+      }
+    }
+  }
+]

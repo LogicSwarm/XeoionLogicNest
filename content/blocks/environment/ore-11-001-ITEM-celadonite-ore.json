@@ -1,0 +1,4 @@
+type: oreBlock
+name: Celadonite ore
+variants: 3
+itemDrop: 11-001-ITEM-celadonite

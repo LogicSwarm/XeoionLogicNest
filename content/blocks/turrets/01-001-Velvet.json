@@ -1,0 +1,284 @@
+type: ItemTurret
+name: Velvet
+description: Quickly fires 3 pierceing bullets, with graphite bullets frag.
+shoot: {
+  shots: 3
+  shotDelay: 5
+  type: ShootAlternate
+      spread: 1.8
+}
+shootSound: shootArtillerySap
+shootSoundVolume: 1.35
+heatColor: Color.red
+ammoTypes: {
+     11-007-ITEM-levitite: { 
+      speed: 15
+      damage: 58
+      sprite: missile-large
+      width: 12
+      height: 12
+      type: basicBulletType
+      lifetime: 18.5
+      trailEffect: disperseTrail
+      trailChance: 0.2
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: shootSmokeSquareSparse
+      pierceCap: 2
+      despawnEffect: hitBulletColor
+      backColor: C584AE
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: C584AEa9
+      hitColor: C584AE
+            trailRotation: true
+            weaveMag: 1.2
+      weaveScale: 1.5
+     }
+     graphite: {
+        reloadMultiplier: 0.75
+      speed: 5
+      damage: 30
+      sprite: missile-large
+      width: 12
+      height: 12
+      type: basicBulletType
+      lifetime: 19.5
+      trailEffect: disperseTrail
+      trailChance: 0.2
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: colorSpark
+      pierceCap: 2
+      despawnEffect: hitBulletColor
+      backColor: b2c6d2
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: b2c6d2
+      hitColor: b2c6d2
+            trailRotation: true
+            weaveMag: 2.2
+      weaveScale: 2
+      fragBullets: 2
+      fragRandomSpread: 45
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+          speed: 4
+      damage: 27
+      sprite: missile-large
+      width: 9
+      height: 10
+      type: basicBulletType
+      lifetime: 27
+      trailEffect: disperseTrail
+      trailChance: 0.2
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: colorSpark
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: b2c6d2
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: b2c6d2a9
+      hitColor: b2c6d2
+            trailRotation: true
+            weaveMag: 2.4
+      weaveScale: 2
+      fragBullets: 2
+      fragRandomSpread: 45
+      fragOnHit: true
+      fragOnAbsorb: false
+      fragBullet: {
+          speed: 3.25
+      damage: 17
+      sprite: missile-large
+      width: 6.25
+      height: 7
+      type: basicBulletType
+      lifetime: 27
+      trailEffect: disperseTrail
+      trailChance: 0.2
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: b2c6d2
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: b2c6d2a9
+      hitColor: b2c6d2
+            trailRotation: true
+            weaveMag: 3
+      weaveScale: 2
+      }
+      }
+     }
+          surge-alloy: { 
+    reloadMultiplier: 0.9
+    rangeChange: 55
+      speed: 14.3
+      damage: 49
+      sprite: missile-large
+      width: 12
+      height: 12
+      type: basicBulletType
+      lifetime: 17
+      trailEffect: disperseTrail
+      trailChance: 0.3
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: colorSpark
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: FCF287
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: FCF287
+      hitColor: e9c351
+      lightning: 2
+      lightningLength: 6
+      lightningColor: e9c351
+      lightningDamage: 15
+            trailRotation: true
+            fragBullets: 2
+      fragRandomSpread: 45
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+        speed: 11
+      damage: 22
+      sprite: missile-large
+      width: 1
+      height: 11
+      type: basicBulletType
+      lifetime: 11
+      trailEffect: disperseTrail
+      trailChance: 0.2
+      trailLength: 2
+      pierceArmor: false
+      hitEffect: colorSpark
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: FCF287
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: FCF287
+      hitColor: e9c351
+      lightning: 1
+      lightningLength: 5
+      lightningColor: e9c351
+      lightningDamage: 11
+      }
+     }
+    }
+drawer: {
+type: DrawTurret
+  basePrefix: structure-
+  parts: [
+{
+    type: RegionPart
+    suffix: "-barrel"
+    heatProgress: warmup
+    under: true
+    moveY: -2.5
+    moveX: 1.25
+moveRot: -12
+progress: recoil
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-arms"
+    under: true
+    moveY: 0.9
+    moveX: -0.25
+moveRot: 90
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-arms"
+    under: true
+    moveY: 1.25
+    moveX: -0.65
+moveRot: 15
+progress: warmup
+mirror: true
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: fad2ec
+    layer: 110
+    y: 3
+    haloRotation: 0
+    shapes: 3
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: fad2ec
+    layer: 110
+    y: -1
+    haloRotation: 0
+    shapes: 1
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: fad2ec
+    layer: 110
+    y: -2
+    haloRotation: 180
+    shapes: 1
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+    ]
+}
+category: turret
+squareSprite: false
+itemCapacity: 25
+requirements: [
+  11-004-ITEM-zinc/30
+  11-001-ITEM-celadonite/120
+  11-002-ITEM-iolite/80
+]
+shootY: -2.6
+size: 3
+reload: 90
+recoil: 1.25
+range: 255
+scaledHealth: 125
+rotateSpeed: 3
+outlineColor: 0A0C16
+velocityRnd: 0.15
+inaccuracy: 2
+coolant: {
+    type: ConsumeCoolant
+    allowGas: false
+    allowLiquid: true
+    amount: 0.1
+}
+research: 06-002-Iolite-Large-Wall
+researchCostMultiplier: 0.0525

@@ -1,0 +1,115 @@
+generator: "PlanetGenerator"
+localizedName: Atrox
+description: Dark gray planet.
+accessible: true
+visible: true
+alwaysUnlocked: true
+  "mesh": [
+    {
+      "type": "NoiseMesh",
+      "seed": 18,
+      "divisions": 5,
+      "radius": 0.88,
+      "octaves": 1,
+      "persistence": 0.68,
+      "scale": 5,
+      "mag": 1,
+      "color1": "#4d4e52",
+      "color2": "#2c2c2e",
+      "colorOct": 7,
+      "colorPersistence": 0.6,
+      "colorScale": 0.38,
+      "colorThreshold": 0.5
+    },
+    {
+      "type": "NoiseMesh",
+      "seed": 13,
+      "divisions": 5,
+      "radius": 0.91,
+      "octaves": 6,
+      "persistence": 0.1,
+      "scale": 2.1,
+      "mag": 0.4,
+      "color1": "#54617a",
+      "color2": "#273b52",
+      "colorOct": 5,
+      "colorPersistence": 0.6,
+      "colorScale": 0.38,
+      "colorThreshold": 0.5
+    }
+  ],
+  "cloudMesh": [
+    {
+      "type": "HexSkyMesh",
+      "seed": 141,
+      "speed": 0.6,
+      "radius": 0.2,
+      "divisions": 5,
+      "color": "#82c5bc83",
+      "octaves": 7,
+      "persistence": 0.45,
+      "scale": 0.6,
+      "thresh": 0.4
+    },
+    {
+      "type": "HexSkyMesh",
+      "seed": 125,
+      "speed": 0.6,
+      "radius": 0.25,
+      "divisions": 5,
+      "color": "#5d7d8d",
+      "octaves": 7,
+      "persistence": 0.45,
+      "scale": 0.8,
+      "thresh": 0.4
+    }
+  ]
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLegacyLaunchPads: false
+allowSectorInvasion: true
+allowSelfSectorLaunch: true
+
+iconColor: bce9e3
+landCloudColor: bce9e3
+atmosphereColor: 5d8d86
+hasAtmosphere: true
+bloom: true
+
+rules: {
+ fog: true
+ staticFog: true
+ coreDestroyClear: true
+ onlyDepositCore: true
+}
+
+campaignRuleDefaults: {
+ fog: true
+ hideSpawns: false
+ rtsAI: true
+}
+
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+startSector: 35
+sectorSeed: 4
+sectorSize: 2.5
+parent: sun
+solarSystem: sun
+tidalLock: false
+orbitRadius: 35
+orbitTime: 30000
+orbitSpacing: 1.5
+radius: 0.9
+
+prebuildBase: true
+clearSectorOnLose: true
+defaultCore: 09-006-core-obelisk
+enemyBuildSpeedMultiplier: 0.5
+enemyCoreSpawnReplace: false
+updateLighting: false
+
+launchCandidates: []
+itemWhitelist: []

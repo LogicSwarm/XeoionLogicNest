@@ -1,0 +1,17 @@
+type: LiquidRouter
+researchCostMultiplier: 2.25
+requirements: [
+  silicon/5
+  11-002-ITEM-iolite/25
+]
+size: 2
+health: 525
+liquidCapacity: 1900
+liquidPadding: 3
+squareSprite: false
+name: Distribution Tank
+description: A Pad that gets filled with liquid to be used later.
+underBullets: false
+solid: false
+category: liquid
+research: 04-001-iolite-distribution-router

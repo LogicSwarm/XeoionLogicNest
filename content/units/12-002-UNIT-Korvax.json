@@ -1,0 +1,141 @@
+type: legs
+legCount: 4
+legLength: 13
+legSpeed: 0.25
+legForwardScl: 0.12
+legMoveSpace: 1.3
+hovering: true
+speed: 1.45
+hitSize: 12.75
+isEnemy: false
+mineSpeed: 3
+mineTier: 1
+buildSpeed: 1.7
+drag: 0.55
+groundLayer: 60
+name: Korvax
+description: Protector of the Beacon core, fires alternating bullets at enemies but when firing movment is slowed.
+health: 250
+armor: 2
+mineFloor: true
+mineWalls: true
+itemCapacity: 50
+alwaysUnlocked: true
+outlineColor: 00000000
+weapons: [
+  {
+    x: 0
+    y: 0
+    mirror: false
+    name: 12-002-UNIT-Korvax-air
+    heatColor: Color.red
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootDisperse
+    shootY: 0
+    reload: 88
+    shootStatus: slow
+    bullet: {
+      speed: 17.5
+      damage: 35
+      width: 8
+      height: 9.5
+      type: basicBulletType
+      lifetime: 9
+      homingPower: 0.09
+      trailEffect: disperseTrail
+      trailChance: 0.4
+      trailLength: 6
+      buildingDamageMultiplier: 0.01
+      pierceArmor: false
+      pierceCap: 2
+      hitEffect: none
+      despawnEffect: disperseTrail
+      weaveScale: 2
+      weaveMag: 1.3
+      backColor: d1efff
+      frontColor: dddddd
+      lightColor: ababab
+      trailColor: d1efff
+      hitColor: d1efff
+      hitEffect: {
+        type: ExplosionEffect
+        lifetime: 20
+        waveStroke: 1
+        waveColor: d1efff
+        sparkColor: acacac
+        waveRad: 3
+        smokeSize: 1
+        smokeSizeBase: 0.5
+        sparks: 6
+        sparkRad: 20
+        sparkLen: 4
+        sparkStroke: 1.5
+              trailRotation: true
+      }
+    }
+  }
+  {
+    x: 0
+    y: 0.1
+    mirror: false
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: none
+    shootY: 0.2
+    reload: 88
+    bullet: {
+      speed: 7.5
+      damage: 19
+      width: 7
+      height: 8
+      type: basicBulletType
+      lifetime: 9.5
+      trailEffect: disperseTrail
+      trailChance: 0.3
+      trailLength: 5
+      buildingDamageMultiplier: 0.01
+      pierceArmor: false
+      pierceCap: 2
+      hitEffect: none
+      despawnEffect: none
+      weaveScale: 2
+      weaveMag: 1
+      backColor: d1efff
+      frontColor: dddddd
+      lightColor: ababab
+      trailColor: d1efff
+      hitColor: d1efff
+      fragBullets: 4
+      fragRandomSpread: 90
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+          speed: 8.5
+          damage: 15
+          width: 4
+          height: 5
+          type: basicBulletType
+          lifetime: 12
+          homingPower: 0.05
+          homingDelay: 9
+          trailEffect: disperseTrail
+          trailChance: 0.15
+          trailLength: 2
+          buildingDamageMultiplier: 0.01
+          pierceArmor: false
+          pierceCap: 1
+          hitEffect: none
+          despawnEffect: none
+          backColor: d1efff
+          frontColor: dddddd
+          lightColor: ababab
+          trailColor: d1efff
+          hitColor: d1efff
+                trailRotation: true
+      }
+    }
+  }
+]

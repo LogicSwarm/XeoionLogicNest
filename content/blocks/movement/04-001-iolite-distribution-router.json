@@ -1,0 +1,15 @@
+type: LiquidRouter
+requirements: [
+  11-001-ITEM-celadonite/1
+  11-002-ITEM-iolite/3
+]
+size: 1
+health: 150
+liquidCapacity: 200
+underBullets: true
+solid: true
+name: Distribution Gateway
+category: liquid
+research: 04-001-iolite-distribution-duct
+description: Quickly splits liquids in 4 ways.
+researchCostMultiplier: 1

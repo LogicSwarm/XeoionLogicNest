@@ -1,0 +1,244 @@
+type: ItemTurret
+name: Refract
+description: Fires a Laser beam that pierces through many enemies, needs power and ammo. Zinc ammo deals slight fire damage.
+shoot: {
+  shots: 2
+  shotDelay: 20
+}
+shootSound: shootEclipse
+shootSoundVolume: 1.4
+ammoTypes: {
+     11-004-ITEM-zinc: { 
+      speed: 9
+      damage: 62
+      width: 11
+      height: 11
+      type: basicBulletType
+      lifetime: 35
+      trailEffect: railTrail
+      trailChance: 0.225
+      trailLength: 3
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 4
+      despawnEffect: colorSpark
+      backColor: E88A75
+      status: burning
+      statusDuration: 75
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: E88A75
+      hitColor: E88A75
+      trailRotation: true
+    intervalBullets: 2
+    bulletInterval: 7.25
+    intervalRandomSpread: 0
+    intervalSpread: 45
+             intervalBullet: {
+ type: RailBulletType // RailBulletType // ShrapnelBulletType
+ length: 62
+ damage: 45
+ hitColor: E88A75
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+ status: burning
+      statusDuration: 40
+      }
+     }
+     silicon: { 
+        reloadMultiplier: 1.45
+        rangeChange: 30
+        ammoMultiplier: 1.25
+      speed: 4.5
+      damage: 39
+      width: 10
+      height: 10
+      type: basicBulletType
+      lifetime: 70
+      trailEffect: disperseTrail
+      trailChance: 0.175
+      trailLength: 4
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 2
+      despawnEffect: none
+      backColor: 53565c
+      frontColor: fbfbfb
+      lightColor: ababab
+      homingPower: 0.52
+      trailColor: 53565c
+      hitColor: 53565c
+      trailRotation: true
+    intervalBullets: 2
+    bulletInterval: 23
+    intervalRandomSpread: 0
+    intervalSpread: 35
+             intervalBullet: {
+ type: RailBulletType // RailBulletType // ShrapnelBulletType
+ length: 45
+ damage: 31
+ hitColor: 53565c
+ trailColor: 53565c
+ backColor: 53565c
+      frontColor: fbfbfb
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: none
+ smokeEffect: none
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: none
+ fragBullets: 1
+      fragRandomSpread: 5
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+          speed: 6.5
+          damage: 24
+          width: 8
+          height: 9
+          type: basicBulletType
+          lifetime: 28
+          trailEffect: disperseTrail
+          trailChance: 0.1
+          trailLength: 4
+          pierceArmor: false
+          hitEffect: colorSpark
+          trailRotation: true
+          despawnEffect: none
+          backColor: 53565c
+          frontColor: ffffff
+          homingDelay: 3.5
+      homingPower: 1.2
+          lightColor: 00000000
+          trailColor: 53565c
+          hitColor: 53565c
+      }
+     }
+    }
+}
+drawer: {
+type: DrawTurret
+  basePrefix: structure-
+  parts: [
+        {
+    type: RegionPart
+    suffix: "-arm"
+    under: true
+    moveY: 4
+    moveX: -4
+    y: 2
+moveRot: 15
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-barrel"
+    heatProgress: warmup
+    under: true
+    moveY: -1.25
+    moveX: -0.65
+moveRot: -32
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-bullet"
+    under: true
+    moveY: -9.25
+    y: 2
+    moveX: 2
+moveRot: -15
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-arm"
+    under: true
+    moveY: 4
+    moveX: -0.65
+moveRot: 15
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-main"
+    heatProgress: warmup
+    under: true
+    moveY: -2
+    y: 2
+    moveX: 0
+progress: recoil
+}
+{
+    type: RegionPart
+    suffix: ""
+    under: true
+    moveY: -2
+    y: 2
+    moveX: 0
+moveRot: 0
+progress: recoil
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: E88A75
+    layer: 110
+    y: 0
+    haloRotation: 45
+    shapes: 4
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: E88A75
+    layer: 110
+    y: 3
+    haloRotation: 0
+    shapes: 1
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+    ]
+}
+category: turret
+squareSprite: false
+itemCapacity: 25
+requirements: [
+  11-004-ITEM-zinc/60
+  11-001-ITEM-celadonite/185
+  11-002-ITEM-iolite/95
+  silicon/25
+]
+shootY: 0.15
+size: 3
+reload: 135
+recoil: 2.75
+range: 280
+scaledHealth: 135
+rotateSpeed: 2.35
+outlineColor: 0A0C16
+velocityRnd: 0.15
+consumes: {
+    power: 1
+}

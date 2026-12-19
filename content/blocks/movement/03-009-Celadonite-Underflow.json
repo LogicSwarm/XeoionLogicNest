@@ -1,0 +1,12 @@
+type: OverflowGate
+name: Underflow Gate
+invert: true
+description: Gateway that doesn't allow forward outputs unless the sides are blocked.
+category: distribution
+requirements: [
+  11-001-ITEM-celadonite/2
+  11-002-ITEM-iolite/6
+]
+researchCostMultiplier: 0.5
+research: 03-008-Celadonite-Overflow
+researchCostMultiplier: 0.5

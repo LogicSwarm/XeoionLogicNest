@@ -1,0 +1,14 @@
+type: DirectionalUnloader
+name: Packager
+description: Takes items out of storage containers; this does not incude cores.
+size: 1
+category: distribution
+requirements: [
+  11-001-ITEM-celadonite/15
+]
+speed: 6
+solid: true
+underBullets: true
+regionRotated1: 1
+allowCoreUnload: false
+researchCostMultiplier: 0.5

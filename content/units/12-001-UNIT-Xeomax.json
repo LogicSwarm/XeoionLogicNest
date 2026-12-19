@@ -1,0 +1,70 @@
+type: legs
+legCount: 4
+legLength: 11
+legSpeed: 0.2
+legForwardScl: 0.25
+legMoveSpace: 1.1
+hovering: true
+speed: 1.3
+hitSize: 10.45
+isEnemy: false
+mineSpeed: 2.5
+mineTier: 1
+buildSpeed: 1.2
+drag: 0.5
+groundLayer: 60
+name: Xeomax
+description: Protector of the Obelisk core, fires duel shells; when firing movment is heavly nerfed.
+health: 225
+armor: 2
+mineFloor: true
+mineWalls: true
+itemCapacity: 30
+alwaysUnlocked: true
+outlineColor: 00000000
+weapons: [
+  {
+    x: 0
+    y: -0.9
+    mirror: true
+    name: 12-001-UNIT-Xeomax-air
+    heatColor: Color.red
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootLocus
+    shootY: 1
+    reload: 60
+    shootStatus: slow
+    shoot: {
+        firstShotDelay: 1
+        shots: 2
+        shotDelay: 0
+        }
+    bullet: {
+      speed: 10
+      damage: 23
+      width: 7
+      height: 8
+      type: basicBulletType
+      lifetime: 12.9
+      homingPower: 0.08
+      trailEffect: disperseTrail
+      trailChance: 0.3
+      trailLength: 5
+      buildingDamageMultiplier: 0.01
+      pierceArmor: false
+      pierceCap: 2
+      hitEffect: none
+      despawnEffect: none
+      weaveScale: 3
+      weaveMag: 1.3
+      backColor: d1efff
+      frontColor: dddddd
+      lightColor: ababab
+      trailColor: d1efff
+      hitColor: d1efff
+            trailRotation: true
+    }
+  }
+]

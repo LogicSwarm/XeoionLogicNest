@@ -1,0 +1,18 @@
+type: Drill 
+name: Blade Drill
+tier: 2
+description: Quickly mines basic tiers of ores out the ground.
+drillTime: 400
+health: 150
+itemCapacity: 15
+size: 2
+squareSprite: false
+category: production
+hasLiquids: false
+requirements: [
+  11-001-ITEM-celadonite/15
+]
+ambientSound: loopDrill
+ambientSoundVolume: 0.032
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.0625

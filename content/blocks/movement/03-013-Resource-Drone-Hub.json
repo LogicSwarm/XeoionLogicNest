@@ -1,0 +1,19 @@
+type: UnitCargoLoader
+name: Drone Hub
+description: Constructs untargetable drones; that move resources at a fast speed across the sector to resource pads.
+size: 4
+unitType: 12-000-HIDDEN-UNIT-Resource-Drone
+buildTime: 345
+consumes: {
+  power: 6
+  liquid: nitrogen/0.8
+}
+polyColor: EAB678
+polyRadius: 10
+squareSprite: false
+itemCapacity: 450
+category: distribution
+requirements: [
+  metaglass/25
+  copper/120
+]

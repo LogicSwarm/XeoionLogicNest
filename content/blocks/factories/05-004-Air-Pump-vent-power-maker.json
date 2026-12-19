@@ -1,0 +1,38 @@
+type: ThermalGenerator
+name: Magma Extractor
+description: Takes slag from flowing rivers of magma under the surface; which can only be placed on high pressure points that magma has exploded out due to build up.
+size: 3
+attribute: steam
+displayEfficiencyScale: 0.11111111111
+displayEfficiency: false
+minEfficiency: 8
+powerProduction: 0.353333
+generateEffect: turbinegenerate
+effectChance: 0.04
+squareSprite: false
+category: power
+requirements: [
+  11-001-ITEM-celadonite/25
+  11-002-ITEM-iolite/15
+]
+ambientSound: loopHum
+ambientSoundVolume: 0.07
+outputLiquid: slag/0.0555555555555
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawFlame
+    color: ffef99
+}
+{
+    type: DrawRegion
+    suffix: -hight
+}
+]
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.5
