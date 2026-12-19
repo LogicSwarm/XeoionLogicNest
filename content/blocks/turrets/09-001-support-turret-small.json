@@ -1,0 +1,168 @@
+type: PowerTurret
+name: Refabricator
+description: Fires 3 orbs at damaged buildings to repair them.
+shoot: {
+  shots: 3
+  shotDelay: 10
+}
+shootSound: shootMalign
+targetHealing: true
+shootSoundVolume: 0.65
+shootType: {
+      speed: 12
+      damage: 12
+      sprite: large-orb
+      width: 10
+      height: 10
+      type: basicBulletType
+      lifetime: 15
+      trailEffect: shootSmokeSquareSparse
+      trailChance: 0.3
+      trailLength: 9
+      pierceArmor: false
+      hitEffect: shootSmokeSquareSparse
+      pierceCap: 2
+      despawnEffect: hitBulletColor
+      backColor: 84f491
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: 84f491ff
+      hitColor: 84f491
+            trailRotation: true
+            weaveMag: 1
+      weaveScale: 2
+      healPercent: 7
+      collidesTeam: true
+      fragBullets: 6
+      fragRandomSpread: 0
+      fragSpread: 60
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+      speed: 7
+      damage: 5
+      sprite: large-orb
+      width: 7
+      height: 7
+      type: basicBulletType
+      lifetime: 10
+      trailEffect: none
+      trailChance: 0.09
+      trailLength: 5
+      pierceArmor: false
+      hitEffect: shootSmokeSquareSparse
+      pierceCap: 1
+      despawnEffect: none
+      backColor: 84f491
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: 84f491ff
+      hitColor: 84f491
+      healPercent: 3
+      collidesTeam: true
+      }
+}
+drawer: {
+type: DrawTurret
+  basePrefix: heal-
+  parts: [
+{
+    type: RegionPart
+    suffix: "-blade"
+    heatColor: 84f491ab
+    heatProgress: warmup
+    under: true
+    moveY: -2.5
+    moveX: 1.25
+moveRot: -15
+progress: recoil
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: ""
+    under: true
+    moveY: 0.7
+    moveX: 0
+moveRot: 0
+progress: recoil
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-main"
+    heatProgress: warmup
+    heatColor: 84f491ab
+    under: true
+    moveY: 0
+    moveX: 0
+moveRot: 0
+progress: warmup
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-hails"
+    under: true
+    moveY: 1
+    moveX: 0
+moveRot: 0
+progress: warmup
+mirror: false
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: 84f491
+    layer: 110
+    y: 2
+    haloRotation: 0
+    shapes: 3
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: 84f491
+    layer: 110
+    y: -1
+    haloRotation: 180
+    shapes: 1
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+    ]
+}
+category: effect
+squareSprite: false
+itemCapacity: 25
+requirements: [
+  11-004-ITEM-zinc/30
+  11-001-ITEM-celadonite/120
+  11-002-ITEM-iolite/50
+  silicon/25
+]
+shootY: 0.5
+size: 2
+reload: 120
+recoil: 1
+range: 190
+scaledHealth: 90
+rotateSpeed: 3.9
+outlineColor: 0A0C16
+velocityRnd: 0.2
+inaccuracy: 1
+research: 09-006-core-obelisk
+researchCostMultiplier: 0.2
+consumes: {
+    power: 1.75
+}
