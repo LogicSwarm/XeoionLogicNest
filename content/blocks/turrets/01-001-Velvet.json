@@ -13,7 +13,7 @@ heatColor: Color.red
 ammoTypes: {
      11-007-ITEM-levitite: { 
       speed: 15
-      damage: 58
+      damage: 61.5
       sprite: missile-large
       width: 12
       height: 12
@@ -32,8 +32,8 @@ ammoTypes: {
       trailColor: C584AEa9
       hitColor: C584AE
             trailRotation: true
-            weaveMag: 1.2
-      weaveScale: 1.5
+            weaveMag: 1.1
+      weaveScale: 1.4
      }
      graphite: {
         reloadMultiplier: 0.75
