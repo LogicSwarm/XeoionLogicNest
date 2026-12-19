@@ -6,7 +6,7 @@ unitType: 12-000-HIDDEN-UNIT-Resource-Drone
 buildTime: 345
 consumes: {
   power: 6
-  liquid: nitrogen/0.8
+  liquid: hydrogen/0.08
 }
 polyColor: EAB678
 polyRadius: 10
@@ -14,6 +14,8 @@ squareSprite: false
 itemCapacity: 450
 category: distribution
 requirements: [
-  metaglass/25
-  copper/120
+  11-001-ITEM-celadonite/300
+  11-002-ITEM-iolite/250
+  silicon/50
+  grathite/30
 ]
