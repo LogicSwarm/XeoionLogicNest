@@ -6,9 +6,10 @@ speed: 0.6
 hitSize: 8.5
 isEnemy: false
 name: Rift
-description: Ground troop that can expand into a flying unit.
+description: Ground troop that can expand into a flying unit. Can build slowly.
 health: 780
 armor: 1
+buildSpeed: 0.25
 mineFloor: false
 mineWalls: false
 alwaysUnlocked: true
