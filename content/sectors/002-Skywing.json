@@ -1,0 +1,15 @@
+localizedName: Skywing
+description: A strong enemy base sits here, you will need to research hybrid units that can walk and fly.
+planet: axeon
+sector: 36
+difficulty: 2
+alwaysUnlocked: false
+research: {
+  parent: 001-Starfallen
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 001-Starfallen
+    }
+  ]
+}
