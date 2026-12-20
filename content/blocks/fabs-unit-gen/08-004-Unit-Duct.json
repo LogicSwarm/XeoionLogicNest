@@ -3,7 +3,6 @@ canOverdrive: false
 name: Unit Duct
 moveTime: 35
 health: 550
-researchCostMultiplier: 0.5
 underBullets: false
 size: 3
 description: Moves units.
@@ -13,3 +12,13 @@ requirements: [
   silicon/10
 ]
 category: units
+researchCostMultiplier: 0.5
+research: {
+  parent: 08-001-Hybrid-Assembler
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
