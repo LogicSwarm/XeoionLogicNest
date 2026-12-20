@@ -14,3 +14,12 @@ requirements: [
   silicon/10
   11-004-ITEM-zinc/10
 ]
+research: {
+  parent: 08-004-Unit-Duct
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
