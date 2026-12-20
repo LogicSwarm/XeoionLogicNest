@@ -6,6 +6,7 @@ health: 600
 researchCostMultiplier: 0.4
 underBullets: false
 size: 3
+category: units
 description: Routes units onto diffrent unit ducts.
 requirements: [
   11-001-ITEM-celadonite/25
