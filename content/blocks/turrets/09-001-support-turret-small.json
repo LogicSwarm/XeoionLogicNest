@@ -161,8 +161,16 @@ rotateSpeed: 3.9
 outlineColor: 0A0C16
 velocityRnd: 0.2
 inaccuracy: 1
-research: 09-006-core-obelisk
 researchCostMultiplier: 0.2
+research: {
+  parent: 09-006-core-obelisk
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
 consumes: {
     power: 1.75
 }
