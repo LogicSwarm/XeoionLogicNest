@@ -1,10 +1,11 @@
 type: UnitFactory
 size: 3
 name: Hybrid Assembler
+description: Input refined resources and energy to start production of units; Rift.
 configurable: false
 plans: [
   {
-    unit: 12-018-UNIT-Rift-full
+    unit: 12-018-UNIT-Rift
     requirements: [
       silicon/40
       11-004-ITEM-zinc/15
