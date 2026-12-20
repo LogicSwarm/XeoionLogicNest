@@ -6,7 +6,7 @@ squareSprite: false
 unitType: 12-001-UNIT-Xeomax
 health: 4000
 itemCapacity: 10000
-unitCapModifier: 35
+unitCapModifier: 20
 requirements: [
   11-001-ITEM-celadonite/1500
   11-002-ITEM-iolite/1000
