@@ -3,8 +3,11 @@ name: Packager
 description: Takes items out of storage containers; this does not incude cores.
 size: 1
 category: distribution
+research: 03-006-Celadonite-Large-Gateway-Router
 requirements: [
   11-001-ITEM-celadonite/15
+  silicon/5
+  11-002-ITEM-iolite/6
 ]
 speed: 6
 solid: true
