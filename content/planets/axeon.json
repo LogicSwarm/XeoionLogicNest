@@ -67,7 +67,7 @@ alwaysUnlocked: true
 allowCampaignRules: true
 allowLaunchLoadout: false
 allowLaunchSchematics: false
-allowLaunchToNumbered: false
+allowLaunchToNumbered: true
 allowLegacyLaunchPads: false
 allowSectorInvasion: true
 allowSelfSectorLaunch: true
