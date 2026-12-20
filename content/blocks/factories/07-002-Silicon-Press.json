@@ -41,3 +41,13 @@ type: DrawDefault
     suffix: -top
 }
 ]
+researchCostMultiplier: 0.5
+research: {
+  parent: 07-001-Mithril-furnace
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
