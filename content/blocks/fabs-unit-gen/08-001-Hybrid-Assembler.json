@@ -1,0 +1,35 @@
+type: UnitFactory
+size: 3
+name: Hybrid Assembler
+configurable: false
+plans: [
+  {
+    unit: 12-018-UNIT-Rift-full
+    requirements: [
+      silicon/40
+      11-004-ITEM-zinc/15
+    ]
+    time: 700
+  }
+]
+category: units
+squareSprite: false
+consumes: {
+  power: 2
+}
+researchCostMultiplier: 0.5
+research: {
+  parent: 11k-01-core-essence
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
+requirements: [
+  11-001-ITEM-celadonite/160
+  11-002-ITEM-iolite/130
+  silicon/50
+  11-004-ITEM-zinc/15
+]
