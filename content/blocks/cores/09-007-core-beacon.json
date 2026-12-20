@@ -6,7 +6,7 @@ squareSprite: false
 unitType: 12-002-UNIT-Korvax
 health: 13500
 itemCapacity: 25000
-unitCapModifier: 25
+unitCapModifier: 45
 requirements: [
   11-001-ITEM-celadonite/2250
   11-002-ITEM-iolite/1250
