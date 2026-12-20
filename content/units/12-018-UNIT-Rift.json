@@ -69,3 +69,13 @@ weapons: [
     }
   }
 ]
+researchCostMultiplier: 0
+research: {
+  parent: 08-001-Hybrid-Assembler
+  objectives: [
+    {
+      type: OnSector
+      preset: 002-Skywing
+    }
+  ]
+}
