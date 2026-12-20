@@ -4,6 +4,7 @@ planet: axeon
 sector: 36
 difficulty: 3
 alwaysUnlocked: false
+outlineColor: 0A0C16
 research: {
   parent: 001-Starfallen
   objectives: [
