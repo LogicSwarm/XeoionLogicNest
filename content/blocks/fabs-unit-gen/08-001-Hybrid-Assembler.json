@@ -24,7 +24,7 @@ research: {
   objectives: [
     {
       type: OnSector
-      preset: 001-Starfallen //002-Skywing
+      preset: 002-Skywing
     }
   ]
 }
