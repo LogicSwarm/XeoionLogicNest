@@ -1,0 +1,14 @@
+type: PayloadConveyor
+canOverdrive: false
+name: Unit Duct
+moveTime: 35
+health: 550
+researchCostMultiplier: 0.5
+underBullets: false
+size: 3
+description: Moves units.
+requirements: [
+  11-001-ITEM-celadonite/20
+  11-002-ITEM-iolite/15
+  silicon/10
+]

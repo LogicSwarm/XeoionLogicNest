@@ -1,0 +1,15 @@
+type: PayloadRouter
+canOverdrive: false
+name: Unit Duct
+moveTime: 35
+health: 600
+researchCostMultiplier: 0.4
+underBullets: false
+size: 3
+description: Routes units onto diffrent unit ducts.
+requirements: [
+  11-001-ITEM-celadonite/25
+  11-002-ITEM-iolite/20
+  silicon/10
+  11-004-ITEM-zinc/10
+]
