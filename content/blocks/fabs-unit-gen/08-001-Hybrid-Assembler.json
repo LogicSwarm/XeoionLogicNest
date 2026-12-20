@@ -20,7 +20,7 @@ consumes: {
 }
 researchCostMultiplier: 0.5
 research: {
-  parent: 11k-01-core-essence
+  parent: 09-006-core-obelisk
   objectives: [
     {
       type: OnSector
