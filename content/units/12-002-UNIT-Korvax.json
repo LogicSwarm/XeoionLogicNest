@@ -20,7 +20,7 @@ armor: 2
 mineFloor: true
 mineWalls: true
 itemCapacity: 50
-alwaysUnlocked: true
+alwaysUnlocked: false
 outlineColor: 00000000
 weapons: [
   {
@@ -139,3 +139,5 @@ weapons: [
     }
   }
 ]
+researchCostMultiplier: 0
+research: 09-007-core-beacon
