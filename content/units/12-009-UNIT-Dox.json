@@ -108,3 +108,13 @@ weapons: [
     }
   }
 ]
+researchCostMultiplier: 0
+research: {
+  parent: 08-002-Heavy-Assembler
+  objectives: [
+    {
+      type: OnSector
+      preset: 003-Novus
+    }
+  ]
+}
