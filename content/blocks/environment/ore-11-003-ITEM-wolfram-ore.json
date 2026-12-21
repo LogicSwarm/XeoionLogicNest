@@ -1,0 +1,4 @@
+type: oreBlock
+name: wolf ore
+variants: 3
+itemDrop: 11-003-ITEM-wolfram
