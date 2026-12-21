@@ -1,0 +1,33 @@
+type: Drill 
+name: Beam Drill
+tier: 4
+description: Fires lasers at hard ores and mines them, needs slag.
+drillTime: 190
+health: 345
+itemCapacity: 30
+size: 2
+squareSprite: false
+category: production
+hasLiquids: true
+requirements: [
+  11-001-ITEM-celadonite/40
+  11-002-ITEM-iolite/35
+  silicon/15
+]
+ambientSound: loopSmelter
+ambientSoundVolume: 0.04
+researchCostMultiplier: 0.5
+consumes: {
+    liquids: [
+        slag/0.0416666666666668
+    ]
+}
+research: {
+  parent: 02-003-Wall-Breach
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 003-Novus
+    }
+  ]
+}
