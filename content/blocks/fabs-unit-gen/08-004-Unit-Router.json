@@ -1,6 +1,6 @@
 type: PayloadRouter
 canOverdrive: false
-name: Unit Duct
+name: Unit Gateway
 moveTime: 35
 health: 600
 researchCostMultiplier: 0.4
