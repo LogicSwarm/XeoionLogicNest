@@ -242,3 +242,12 @@ velocityRnd: 0.15
 consumes: {
     power: 2
 }
+research: {
+  parent: 01-001-Velvet
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 003-Novus
+    }
+  ]
+}
