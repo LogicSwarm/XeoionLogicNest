@@ -6,7 +6,7 @@ range: 34
 baseColor: 84F491
 squareSprite: false
 consumes: {
-  power: 1
+  power: 2.75
   items: {
     items: [
       11-002-ITEM-iolite/1
