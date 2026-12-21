@@ -1,9 +1,9 @@
 planets: [
   { name: sun, axis0: 0, axis120: 0, size: 3 }
-  { name: serpulo, axis0: 8, axis120: 1 }
-  { name: axeo-mod-axeon, axis0: -6, axis120: 7, size: 1 }
-  { name: erekir, axis0: -4, axis120: 1 }
-  { name: gier, axis0: -5, axis120: 1, size: 10 }
-  { name: notva, axis0: -6, axis120: 5, size: 11 }
-  { name: verilus, axis0: 6, axis120: -2, size: 9 }
+  { name: serpulo, axis0: 8, axis120: 0.15 }
+  { name: axeo-mod-axeon, axis0: -6, axis120: 7, size: 0.5 }
+  { name: erekir, axis0: -4, axis120: 0.15 }
+  { name: gier, axis0: -5, axis120: 1, size: 1 }
+  { name: notva, axis0: -6, axis120: 5, size: 1 }
+  { name: verilus, axis0: 6, axis120: -2, size: 1 }
 ]
