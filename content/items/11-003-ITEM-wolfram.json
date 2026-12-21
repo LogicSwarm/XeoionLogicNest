@@ -1,0 +1,8 @@
+name: Wolframite
+description: "Raw tungsten ore, can be mined by high tier drills."
+hardness: 3
+cost: 0.6
+alwaysUnlocked: false
+color: C9A280
+hiddenOnPlanets: [serpulo, erekir]
+research: 11-002-ITEM-iolite
