@@ -1,0 +1,36 @@
+type: UnitFactory
+size: 3
+name: Heavy Assembler
+description: Input refined resources and energy to start production of units; Dox.
+configurable: false
+plans: [
+  {
+    unit: 12-009-UNIT-Dox
+    requirements: [
+      silicon/50
+      11-001-ITEM-celadonite/60
+    ]
+    time: 750
+  }
+]
+category: units
+squareSprite: false
+consumes: {
+  power: 2
+}
+researchCostMultiplier: 0.5
+research: {
+  parent: 08-001-Hybrid-Assembler
+  objectives: [
+    {
+      type: OnSector
+      preset: 003-Novus
+    }
+  ]
+}
+requirements: [
+  11-001-ITEM-celadonite/180
+  11-002-ITEM-iolite/140
+  silicon/65
+  11-004-ITEM-zinc/20
+]
