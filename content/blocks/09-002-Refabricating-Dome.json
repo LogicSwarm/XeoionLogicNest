@@ -1,6 +1,6 @@
 type: RegenProjector
 name: Refabricating Dome
-description: Rebuilds damaged blocks (reapairs)
+description: Rebuilds damaged blocks (repairs)
 size: 3
 range: 34
 baseColor: 84F491
