@@ -1,0 +1,16 @@
+localizedName: Novus
+description: Three Crux bases sit here, which now also produce tanks, alongside a hidden base tucked away deep in the mountains.
+planet: axeon
+sector: 0
+difficulty: 3
+alwaysUnlocked: false
+outlineColor: 0A0C16
+research: {
+  parent: 002-Skywing
+  objectives: [
+    {
+      type: SectorComplete
+      preset: 002-Skywing
+    }
+  ]
+}
