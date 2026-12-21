@@ -1,0 +1,194 @@
+type: PowerTurret
+name: Bolt
+description: A support turret that needs power to fire smoke shots at enemies making them able move for a while.
+shootSound: shootLancer
+shootSoundVolume: 1.25
+shootType: {
+      speed: 2.35
+      damage: 30
+      sprite: large-orb
+      width: 10
+      height: 10
+      type: basicBulletType
+      lifetime: 200
+      trailEffect: shootSmokeTitan
+      trailChance: 0.3
+      trailLength: 13
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 4
+      status: burning
+      statusDuration: 400
+      despawnEffect: hitBulletColor
+      backColor: C9A280
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: C9A280ff
+      hitColor: C9A280
+        trailRotation: true
+        fragBullets: 10
+      fragRandomSpread: 0
+      fragSpread: 36
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+      speed: 10
+      damage: 12
+      lifetime: 5
+      sprite: large-orb
+      width: 0
+      height: 0
+      type: basicBulletType
+      lifetime: 7.5
+      trailEffect: none
+      trailChance: 0
+            homingPower: 1.1
+      trailLength: 0
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 8
+      despawnEffect: titanSmokeSmall
+      status: slow
+      statusDuration: 320
+      backColor: C9A280
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: C9A280
+      hitColor: C9A280
+        trailRotation: true
+        fragBullets: 2
+      fragRandomSpread: 0
+      fragSpread: 270
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+      speed: 5
+      damage: 8
+      sprite: large-orb
+      width: 10
+      height: 10
+      type: basicBulletType
+      lifetime: 7.5
+      trailEffect: none
+      trailChance: 0
+      homingPower: 1.1
+      trailLength: 9
+      pierceArmor: false
+      status: shocked
+      statusDuration: 180
+      hitEffect: hitBulletColor
+      pierceCap: 10
+      despawnEffect: titanLightSmall
+      backColor: C9A280
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: C9A280
+      hitColor: C9A280
+        trailRotation: true
+      }
+      }
+}
+drawer: {
+type: DrawTurret
+  basePrefix: orange-
+  parts: [
+{
+    type: RegionPart
+    suffix: "-blade"
+    heatProgress: warmup
+    under: true
+    moveY: -1
+    moveX: 3
+moveRot: -5
+progress: recoil
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: ""
+    under: true
+    moveY: 2
+    moveX: 0
+moveRot: 0
+progress: warmup
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-main"
+    heatProgress: warmup
+    under: true
+    moveY: 2
+    moveX: 0
+moveRot: 0
+progress: warmup
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-center"
+    heatProgress: warmup
+    under: true
+    moveY: -3
+    moveX: 0
+moveRot: 0
+progress: recoil
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-arm"
+    heatProgress: warmup
+    under: true
+    moveY: -1
+    moveX: -1
+moveRot: 10
+progress: recoil
+mirror: true
+}
+{
+    type: HaloPart
+    progress: warmup
+    color: C9A280
+    layer: 110
+    y: 0.5
+    haloRotation: 0
+    shapes: 2
+    triLength: 0
+    triLengthTo: 4
+    haloRadius: 10
+    tri: true
+    shapeRotation: 0
+    radius: 4.25
+}
+    ]
+}
+category: effect
+squareSprite: false
+itemCapacity: 25
+requirements: [
+  11-004-ITEM-zinc/60
+  11-001-ITEM-celadonite/150
+  11-002-ITEM-iolite/90
+  silicon/30
+  11-003-ITEM-wolfram/25
+]
+shootY: 1.35
+size: 3
+reload: 225
+recoil: 2.5
+range: 450
+scaledHealth: 100
+rotateSpeed: 4
+outlineColor: 0A0C16
+velocityRnd: 0
+inaccuracy: 1
+consumes: {
+    power: 2.75
+}
+coolant: {
+    type: ConsumeCoolant
+    allowGas: false
+    allowLiquid: true
+    amount: 0.15
+}
