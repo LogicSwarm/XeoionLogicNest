@@ -84,9 +84,9 @@ jsonRecipes: [
       ]
     }
     output: {
-      heat: 18
+      heat: 15
     }
-  craftTime: 45
+  craftTime: 60
   alwaysUnlocked: true 
 }
 ]
