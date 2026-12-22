@@ -9,5 +9,5 @@ requirements: [
 ]
 bridgeReplacement: 03-007-Celadonite-Bridge
 junctionReplacement: 03-004-Celadonite-Intersection-Junction
-research: 09-006-core-obelisk
+research: 03-001-Celadonite-Duct
 researchCostMultiplier: 0.25
