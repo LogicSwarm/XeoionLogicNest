@@ -2,11 +2,11 @@ type: RegenProjector
 name: Refabricating Dome
 description: Rebuilds damaged blocks (repairs)
 size: 3
-range: 34
+range: 26
 baseColor: 84F491
 squareSprite: false
 consumes: {
-  power: 2.75
+  power: 3
   items: {
     items: [
       11-002-ITEM-iolite/1
@@ -21,7 +21,7 @@ effect: {
   colorTo: 62AE7F
   particles: 3
   line: true
-  length: 5
+  length: 7
   baseLength: 1
   strokeFrom: 0.5
   strokeTo: 1.5
@@ -30,14 +30,14 @@ effect: {
   interp: pow2
   sizeInterp: pow2Out
 }
-optionalUseTime: 50
-optionalMultiplier: 2
-healPercent: 0.026666667
+optionalUseTime: 40
+optionalMultiplier: 1.85
+healPercent: 0.02000000025
 requirements: [
-  11-004-ITEM-zinc/25
-  11-001-ITEM-celadonite/150
-  11-002-ITEM-iolite/130
-  silicon/45
+  11-004-ITEM-zinc/30
+  11-001-ITEM-celadonite/160
+  11-002-ITEM-iolite/140
+  silicon/50
 ]
 category: effect
 drawer: {
@@ -54,7 +54,7 @@ drawer: {
     }
   ]
 } 
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.75
 research: {
   parent: 09-001-support-turret-small
   objectives: [
