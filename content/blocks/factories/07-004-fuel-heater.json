@@ -1,0 +1,92 @@
+type: MultiCrafter
+name: "Fuel Burner"
+description: "Uses Slag or Hydrogen to make heat, hydrogen being the stronger fuel."
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/150
+  11-002-ITEM-iolite/120
+  11-004-ITEM-zinc/35
+  silicon/25
+  tungsten/35
+]
+category: crafting
+researchCostMultiplier: 0.5
+size: 3
+//START OF DRAWER
+drawer: [
+    {
+        type: DrawMulti
+    }
+    {
+    type: DrawRegion
+    suffix: -bottom
+}
+{
+    type: DrawLiquidTile
+    drawLiquid: slag
+    padding: 1
+}
+{
+    type: DrawLiquidTile
+    drawLiquid: hydrogen
+    padding: 1
+}
+{
+type: DrawDefault
+}
+{
+    type: DrawRegion
+    suffix: -rotator
+    rotateSpeed: -12 
+    rotation: 0
+}
+{
+    type: DrawRegion
+    suffix: -hight
+}
+{
+    type: DrawHeatOutput
+    suffix: -heat
+}
+{
+  type: DrawHeatRegion
+  suffix: -glow
+  pulse: 3
+  pulseScl: 0
+}
+]
+// END OF DRAWER
+hasPower: false
+hasItems: false
+hasLiquids: true
+liquidCapcity: 85
+jsonRecipes: [
+  {
+    name: slagheat
+    localizedName: Slag Fuel
+    input: {
+      liquids: [
+        slag/0.3333333333333333
+      ]
+    }
+    output: {
+      heat: 10
+    }
+  craftTime: 60
+  alwaysUnlocked: true 
+}
+  {
+    name: hydroheat
+    localizedName: Hydrogen Fuel
+    input: {
+      liquids: [
+        hydrogen/0.3333333333333333
+      ]
+    }
+    output: {
+      heat: 18
+    }
+  craftTime: 45
+  alwaysUnlocked: true 
+}
+]

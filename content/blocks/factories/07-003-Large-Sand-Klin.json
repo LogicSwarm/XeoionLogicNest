@@ -1,0 +1,77 @@
+type: HeatProducer
+name: "Slag Obliterator"
+description: "Glues slag to sand in a slow process exporting heat but needs power."
+size: 3
+itemCapacity: 50
+health: 560
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/160
+  11-002-ITEM-iolite/125
+  11-004-ITEM-zinc/15
+  tungsten/30
+]
+category: "crafting"
+craftEffect: pulverize
+outputItem: 11-004-ITEM-zinc/3
+craftTime: 140
+hasPower: true
+hasLiquids: true
+ambientSound: loopSmelter
+researchCostMultiplier: 1
+ambientSoundVolume: 0.08
+heatOutput: 6
+consumes: {
+    items: [
+        sand/3
+    ]
+    liquids: [
+        slag/0.5
+    ]
+    power: 1.75
+}
+drawer: [
+    {
+        type: DrawMulti
+    }
+    {
+    type: DrawRegion
+    suffix: -bottom
+}
+{
+    type: DrawLiquidTile
+    drawLiquid: slag
+    padding: 2
+}
+{
+type: DrawDefault
+}
+{
+    type: DrawArcSmelt
+    color: ffef99
+    flameRadiusScl: 2
+    particleLife: 25
+    FlameRad: 0.1
+    particleLen: 0.1
+    particleStroke: 0.9
+}
+{
+    type: DrawRegion
+    suffix: -blades
+    rotateSpeed: 8.5
+    rotation: 0
+}
+{
+    type: DrawRegion
+    suffix: -blades
+    rotateSpeed: 8.5
+    rotation: 45
+}
+{
+    type: DrawRegion
+    suffix: -hight
+}
+{
+    type: DrawHeatOutput
+}
+]
