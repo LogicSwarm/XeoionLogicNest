@@ -30,7 +30,7 @@ effect: {
   interp: pow2
   sizeInterp: pow2Out
 }
-optionalUseTime: 40
+optionalUseTime: 16
 optionalMultiplier: 1.85
 healPercent: 0.02000000025
 requirements: [
