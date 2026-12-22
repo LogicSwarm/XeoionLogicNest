@@ -17,7 +17,7 @@ moveSound: loopExtract
 moveSoundVolume: 0.25
 moveSoundPitchMin: 0.7
 moveSoundPitchMax: 1.5
-name: Stratum
+name: Olix
 description: A quick hover unit that fires a stream of homing bullets, automaticly and a center railgun.
 health: 1925
 armor: 7
