@@ -1,0 +1,14 @@
+type: StorageBlock
+itemCapacity: 300
+scaledHealth: 65
+size: 2
+name: "Item Hatch"
+description: "Container that holds 300 diffrent items, packagers can export items out."
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/40
+  silicon/15
+]
+research: 03-005-Celadonite-Gateway-Router
+category: effect
+researchCostMultiplier: 0.5
