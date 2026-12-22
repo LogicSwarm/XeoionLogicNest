@@ -19,5 +19,5 @@
  "hidden": false,
  "minGameVersion": 160.8,
  "hasScripts": false
- dependencies: [cosmic-out, multiblock]
+ dependencies: [cosmic-out, multicrafter]
 }
