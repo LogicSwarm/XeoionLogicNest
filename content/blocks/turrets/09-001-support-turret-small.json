@@ -31,7 +31,7 @@ shootType: {
             trailRotation: true
             weaveMag: 1
       weaveScale: 2
-      healPercent: 2.25
+      healPercent: 4
       collidesTeam: true
       fragBullets: 6
       fragRandomSpread: 0
@@ -58,7 +58,7 @@ shootType: {
       lightColor: ababab
       trailColor: 84f491ff
       hitColor: 84f491
-      healPercent: 0.125
+      healPercent: 1.5
       collidesTeam: true
       }
 }
