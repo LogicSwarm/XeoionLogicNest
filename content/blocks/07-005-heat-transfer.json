@@ -1,0 +1,31 @@
+type: HeatConductor
+size: 2
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawHeatOutput
+    suffix: -heat
+}
+{
+    type: DrawHeatInput
+    suffix: -heat
+}
+]
+health: 240
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/70
+  11-002-ITEM-iolite/50
+  11-004-ITEM-zinc/45
+  silicon/5
+]
+name: "Heat Transfer"
+category: "crafting"
+description: "Moves heat."
+researchCostMultiplier: 1.4
+regionRotated1: 1

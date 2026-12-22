@@ -1,0 +1,31 @@
+type: HeatProducer
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawHeatOutput
+}
+]
+size: 2
+heatOutput: 8
+ambientSound: loopHum
+itemCapacity: 0
+consumes: {
+    power: 2.5
+}
+health: 230
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/110
+  11-002-ITEM-iolite/90
+  11-004-ITEM-zinc/30
+  silicon/10
+]
+name: "Energy heater"
+category: "crafting"
+description: "Turns power into heat that can be transfered."
+researchCostMultiplier: 1.6

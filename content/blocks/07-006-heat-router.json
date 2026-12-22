@@ -1,0 +1,40 @@
+type: HeatConductor
+size: 2
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+type: DrawDefault
+}
+{
+    type: DrawHeatOutput
+    suffix: -heat
+}
+{
+    type: DrawHeatOutput
+    suffix: -heat
+}
+{
+    type: DrawHeatOutput
+    suffix: -heat
+}
+{
+    type: DrawHeatInput
+    suffix: -heat
+}
+]
+health: 240
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/80
+  11-002-ITEM-iolite/40
+  11-004-ITEM-zinc/40
+  silicon/10
+]
+name: "Heat Gateway"
+category: "crafting"
+description: "Routes heat into 3 diffrent ways."
+researchCostMultiplier: 1.4
+regionRotated1: 1
+splitHeat: true
