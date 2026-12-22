@@ -2,7 +2,7 @@ type: RegenProjector
 name: Refabricating Dome
 description: Rebuilds damaged blocks (repairs)
 size: 3
-range: 26
+range: 28
 baseColor: 84F491
 squareSprite: false
 consumes: {
@@ -30,8 +30,8 @@ effect: {
   interp: pow2
   sizeInterp: pow2Out
 }
-optionalUseTime: 16
-optionalMultiplier: 1.85
+optionalUseTime: 30
+optionalMultiplier: 2
 healPercent: 0.02000000025
 requirements: [
   11-004-ITEM-zinc/30
