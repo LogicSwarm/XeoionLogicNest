@@ -47,8 +47,8 @@ weapons: [
     top: true
     alwaysContinuous: false
     ejectEffect: none
-    shootSound: shootArc
-    shootSoundVolume: 0.8
+    shootSound: shootEnergyField
+    shootSoundVolume: 1.1
     shootY: 3.35
     reload: 75
     shoot: {
