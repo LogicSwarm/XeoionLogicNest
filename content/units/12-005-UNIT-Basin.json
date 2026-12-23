@@ -90,6 +90,7 @@ weapons: [
       frontColor: 84F491
       lightColor: ababab
       trailColor: 84F491
+      trailRotation: true
       hitColor: 84F491
       fragBullets: 2
       fragRandomSpread: 60
