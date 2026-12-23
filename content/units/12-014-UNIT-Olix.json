@@ -19,8 +19,8 @@ moveSoundPitchMin: 0.7
 moveSoundPitchMax: 1.5
 name: Olix
 description: A quick hover unit that fires a stream of homing bullets, automaticly and a center railgun.
-health: 1925
-armor: 7
+health: 1860
+armor: 5
 useEngineElevation: false
 mineFloor: false
 mineWalls: false
