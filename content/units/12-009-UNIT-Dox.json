@@ -108,7 +108,7 @@ weapons: [
     }
   }
 ]
-researchCostMultiplier: 0
+researchCostMultiplier: 0.1
 research: {
   parent: 08-002-Heavy-Assembler
   objectives: [
