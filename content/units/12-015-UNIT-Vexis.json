@@ -1,0 +1,255 @@
+type: hover
+speed: 3
+rotateSpeed: 4.65
+accel: 0.08
+hitSize: 19.25
+isEnemy: false
+faceTarget: true
+hovering: true
+canDrown: false
+buildSpeed: 0
+drag: 0.095
+groundLayer: 50
+engineSize: 3
+engineOffset: 13.74
+shadowElevation: 0.25
+moveSound: loopExtract
+moveSoundVolume: 0.3
+moveSoundPitchMin: 0.7
+moveSoundPitchMax: 1.5
+name: Vexis
+description: Tanky Hovercraft that has a front cannon, 2 quick anti projectile guns and a auto tarrget artillery.
+health: 2420
+armor: 7
+useEngineElevation: false
+mineFloor: false
+mineWalls: false
+itemCapacity: 30
+alwaysUnlocked: true
+outlineColor: 0A0C16
+abilities: [
+  {
+    type: MoveEffectAbility
+    teamColor: true
+    effect: missileTrailShort
+    x: 0
+    y: -13.74
+    interval: 4
+    minVelocity: 0.5
+  }
+]
+parts: [
+  {
+    type: HoverPart
+    x: 11
+    y: -5.5
+    mirror: true
+    radius: 5
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    sides: 6
+    color: C584AE
+  }
+    {
+    type: HoverPart
+    x: 7.5
+    y: -9.5
+    mirror: true
+    radius: 6
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    sides: 6
+    color: C584AE
+  }
+      {
+    type: HoverPart
+    x: 9.55
+    y: 1
+    mirror: true
+    radius: 4.85
+    phase: 90
+    stroke: 2
+    layerOffset: -0.002
+    sides: 6
+    color: C584AE
+  }
+]
+weapons: [
+  {
+    name: 12-Front-Autocannon-no-outline
+    type: PointDefenseWeapon
+    x: 6.8
+    y: -1.5
+    baseRotation: 0
+    shootCone: 175
+    rotationLimit: 120
+    mirror: true
+    rotate: true
+    reload: 8
+    targetInterval: 3.25
+    targetSwitchInterval: 3.25
+    recoil: 0.425
+    bullet: {
+      shootSound: shootLaser
+      shootEffect: sparkShoot
+      hitEffect: pointHit
+      maxRange: 95
+      damage: 18
+      color: D161959f
+    }
+  }
+  {
+    name: 12-015-UNIT-Vexis-cannon
+    x: 0
+    y: 0.85
+    mirror: true
+    rotate: false
+    continuous: false
+    alwaysContinuous: false
+    layerOffset: -0.001
+    alternate: false
+    under: false
+    top: false
+    recoil: 2.5
+    ejectEffect: none
+    shootSound: shootBeamPlasmaSmall
+    shootSoundVolume: 0.68 //r a g e b a i t :3
+        parts: [{
+suffix: -barrel
+under: true
+moveY: -1.19
+layerOffset: -0.001
+moveX: 0
+moveRot: 0
+progress: recoil
+mirror: true
+}]
+    shootY: 8.85
+    shootX: 5.5
+    reload: 90
+    shoot: {
+      shots: 2
+      shotDelay: 20
+      type: ShootAlternate
+      spread: -1.95
+    }
+    bullet: {
+      speed: 9
+      damage: 68
+      width: 11
+      height: 12
+      sprite: missile-large
+      type: basicBulletType
+      lifetime: 25.85
+      trailEffect: sparkShoot
+      trailChance: 0.9
+      trailLength: 10
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 2
+      despawnEffect: hitBulletColor
+      backColor: D16195
+      frontColor: ffffffdb
+      lightColor: ababab
+      trailColor: D16195
+      hitColor: D16195
+      trailRotation: true
+      weaveScale: 1
+      weaveMag: 10
+      fragBullets: 2
+      fragRandomSpread: 2
+      fragSpread: 18
+      fragOnHit: true
+      fragOnAbsorb: false
+      fragBullet: {
+      speed: 5
+      sprite: large-bomb
+      damage: 10
+      width: 11
+      height: 11
+      type: basicBulletType
+      collidesAir: true
+      lifetime: 40
+      homingDelay: 5
+      homingPower: 1
+      trailEffect: colorSpark
+      trailChance: 0.025
+      trailLength: 4
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 2
+      despawnEffect: none
+      backColor: D16195
+      frontColor: ffffff
+      lightColor: ababab
+      trailColor: D16195
+      hitColor: D161959b
+            trailRotation: true
+            spin: 5
+      }
+      }
+  }
+    {
+    name: 12-015-UNIT-Vexis-turret
+    x: 0
+    y: -7.65
+    mirror: false
+    rotate: true
+    rotateSpeed: 2.5
+    controllable: false
+    continuous: false
+    autoTarget: true
+    alwaysContinuous: false
+    under: false
+    ejectEffect: none
+    reload: 160
+    recoil: 0.7
+    shootSound: shootAvert
+    shootSoundVolume: 2.2
+    shoot: {
+      shots: 2
+      shotDelay: 20
+      type: ShootAlternate
+      spread: 5
+    }
+    bullet: {
+speed: 8
+      collidesAir: false
+      width: 9
+      height: 10
+      type: ArtilleryBulletType
+      lifetime: 20
+      sprite: missile-large
+      lightning: 3
+      lightningLength: 5
+      lightningColor: D16195
+      lightningDamage: 10
+      despawnSound: shockBullet
+      collidesTiles: false
+      trailChance: 0.09
+      trailLength: 7
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: D16195
+      frontColor: fffffff
+      lightColor: ababab
+      trailColor: D16195
+      hitColor: D16195
+      weaveMag: 1.65
+      weaveScale: 1.25
+      splashDamageRadius: 14
+      splashDamage: 12
+
+      trailEffect: colorSpark
+      trailRotation: true
+      trailInterval: 3
+    }
+  }
+]
