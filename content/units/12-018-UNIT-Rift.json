@@ -69,7 +69,7 @@ weapons: [
     }
   }
 ]
-researchCostMultiplier: 0
+researchCostMultiplier: 0.1
 research: {
   parent: 08-001-Hybrid-Assembler
   objectives: [
