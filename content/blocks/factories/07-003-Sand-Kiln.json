@@ -12,7 +12,7 @@ requirements: [
 category: "crafting"
 craftEffect: pulverize
 outputItem: 11-004-ITEM-zinc/1
-craftTime: 140
+craftTime: 150
 hasPower: false
 hasLiquids: true
 ambientSound: loopSmelter
@@ -22,7 +22,7 @@ consumes: {
         sand/2
     ]
     liquids: [
-        slag/0.4
+        slag/0.3333333333333333
     ]
 }
 drawer: [
