@@ -12,7 +12,7 @@ mineSpeed: 2.5
 mineTier: 1
 buildSpeed: 1.2
 drag: 0.5
-groundLayer: 60
+groundLayer: 63
 name: Xeomax
 description: Protector of the Obelisk core, fires duel shells; when firing movment is heavly nerfed.
 health: 225

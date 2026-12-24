@@ -12,7 +12,7 @@ mineSpeed: 3
 mineTier: 1
 buildSpeed: 1.7
 drag: 0.55
-groundLayer: 60
+groundLayer: 63
 name: Korvax
 description: Protector of the Beacon core, fires alternating bullets at enemies but when firing movment is slowed.
 health: 250

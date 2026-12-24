@@ -10,7 +10,7 @@ hitSize: 12
 isEnemy: false
 buildSpeed: 1.25
 drag: 0.5
-groundLayer: 60
+groundLayer: 63
 name: Basin
 description: Tier 2 mech with duo side guns and a healing laser.
 health: 1800

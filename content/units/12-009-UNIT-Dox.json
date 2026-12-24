@@ -16,7 +16,7 @@ treadRects: [
 ]
 buildSpeed: 0
 drag: 0.5
-groundLayer: 45
+groundLayer: 60
 name: Dox
 description: Small quick tank with twin weapons that cause small knockback to the small ground unit :3 !
 health: 750

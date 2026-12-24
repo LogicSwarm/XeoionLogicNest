@@ -17,7 +17,7 @@ treadRects: [
 ]
 buildSpeed: 0
 drag: 0.5
-groundLayer: 45
+groundLayer: 60
 name: Astro
 description: Tier 3 tank with a long range priercing railgun that stuns units that is supported by 2 side guns also has rotating orbs to catch quick un-hittable targets.
 health: 4850

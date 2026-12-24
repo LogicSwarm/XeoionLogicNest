@@ -11,7 +11,7 @@ hitSize: 8.25
 isEnemy: false
 buildSpeed: 1
 drag: 0.45
-groundLayer: 60
+groundLayer: 63
 name: Krast
 description: Small support class mech; slows enemies with it's low damage shots and heals slowly.
 health: 650
