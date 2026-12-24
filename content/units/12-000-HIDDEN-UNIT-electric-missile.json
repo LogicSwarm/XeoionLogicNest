@@ -1,0 +1,53 @@
+type: missile
+trailColor: e9c350
+template: MissileUnitType
+useUnitCap: false
+engineColor: e9c350
+engineSize: 1.75
+speed: 4
+maxRange: 5.45
+lifetime: 40
+outlineColor: 0A0C16
+engineLayer: 110
+health: 55
+lowAltitude: true
+range: 3
+hidden: true  
+weapons: [
+  {
+    reload: 1
+    shake: 0
+    shootOnDeath: true
+    mirror: true
+    shootCone: 360
+    shake: 1
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 8
+      splashDamageRadius: 25
+      lightning: 3
+      lightningLength: 8
+      lightningColor: e9c351
+      lightningDamage: 9
+      color: e9c351
+      backColor: e9c350b9
+      frontColor: fffffff
+      lightColor: ababab
+      trailColor: e9c350
+      hitColor: e9c350
+    }
+  } 
+]
+parts: [
+    {
+    type: FlarePart
+        progress: life
+        radius: 0
+        radiusTo: 15
+        stroke: 3
+        rotation: 45
+        y: -5
+        followRotation: true
+        color1: e9c350
+    }
+]
