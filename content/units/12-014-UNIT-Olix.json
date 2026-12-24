@@ -9,7 +9,7 @@ hovering: true
 canDrown: false
 buildSpeed: 0
 drag: 0.09
-groundLayer: 50
+groundLayer: 70
 engineSize: 3
 engineOffset: 10
 shadowElevation: 0.225
