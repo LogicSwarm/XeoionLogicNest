@@ -103,6 +103,7 @@ weapons: [
       despawnEffect: none
       weaveScale: 2
       weaveMag: 1
+      trailRotation: true
       backColor: d1efff
       frontColor: dddddd
       lightColor: ababab
