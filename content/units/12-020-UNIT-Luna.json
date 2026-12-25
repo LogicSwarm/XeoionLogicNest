@@ -1,0 +1,152 @@
+type: mech
+canBoost: true
+targetAir: true
+boostMultiplier: 2.5
+speed: 0.6
+hitSize: 17
+isEnemy: false
+name: Luna
+description: Has 2 fast firing reapters that can not go over blocks.
+engineOffset: 11
+health: 2800
+armor: 9
+groundLayer: 57
+buildSpeed: 0.5
+mineFloor: false
+mineWalls: false
+alwaysUnlocked: false
+outlineColor: 00000000
+weapons: [
+  {
+    name: 12-020-UNIT-Luna-reapters
+    x: 0
+    y: 0
+    mirror: true
+    top: true
+    continuous: false
+    alwaysContinuous: false
+    ejectEffect: none
+    alternate: true
+    heatColor: Color.red
+    shootSound: shootDisperse
+    shootSoundVolume: 1.6
+    shootY: 4.5
+      parts: [
+        {
+    type: RegionPart
+    suffix: "-wires"
+    under: true
+    x: 3.35
+    y: -1
+    layerOffset: -0.002
+mirror: false
+heatColor: F3DEA000
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    x: 3.35
+    y: -1
+    layerOffset: -0.001
+mirror: false
+color: e9c350
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    x: 3.35
+    y: -1
+    layerOffset: -0.001
+mirror: false
+color: F3DEA0
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    x: 3.35
+    y: -1
+    layerOffset: -0.001
+mirror: false
+color: ffffff4a
+}
+  ]
+    shootX: 8
+    inaccuracy: 5.5
+    reload: 15
+    recoil: 3.75
+    bullet: {
+      speed: 8
+      collidesAir: false
+      width: 10
+      height: 11
+      type: basicBulletType
+      lifetime: 28
+      lightning: 2
+      lightningLength: 9
+      lightningColor: e9c351
+      lightningDamage: 16
+      homingPower: 0.09
+      homingDelay: 1.225
+      despawnSound: shockBullet
+      collidesTiles: true
+      trailChance: 0.08
+      trailLength: 11
+      buildingDamageMultiplier: 1.3
+      pierceArmor: false
+      hitEffect: hitBulletColor
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: e9c350b9
+      damage: 16
+      frontColor: fffffff
+      lightColor: ababab
+      trailColor: e9c350
+      hitColor: e9c350
+      weaveMag: 1.75
+      weaveScale: 3
+      splashDamageRadius: 18
+      splashDamage: 12
+
+      trailEffect: colorSpark
+      trailRotation: true
+      trailInterval: 3
+  }
+}
+]
+  parts: [
+        {
+    type: RegionPart
+    suffix: "-wires"
+    under: true
+    layerOffset: -0.002
+mirror: false
+heatColor: F3DEA000
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    layerOffset: -0.001
+mirror: false
+color: e9c350
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    layerOffset: -0.001
+mirror: false
+color: F3DEA0
+}
+        {
+    type: RegionPart
+    suffix: "-wires-heat"
+    under: true
+    layerOffset: -0.001
+mirror: false
+color: ffffff4a
+}
+  ]
