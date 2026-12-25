@@ -1,12 +1,13 @@
 type: PowerTurret
 name: Refabricator
-description: Fires 3 orbs at damaged buildings to repair them.
+description: Fires 3 orbs at damaged buildings to repair them. Not Suppressable.
 shoot: {
   shots: 3
   shotDelay: 10
 }
 shootSound: shootMalign
 targetHealing: true
+suppressable: true
 shootSoundVolume: 0.65
 shootType: {
       speed: 12
