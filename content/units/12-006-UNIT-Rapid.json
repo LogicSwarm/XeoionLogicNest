@@ -1,0 +1,150 @@
+type: legs
+legCount: 6
+legLength: 16
+legSpeed: 0.2
+legForwardScl: 0.1
+legMoveSpace: 0.8
+hovering: true
+speed: 1
+hitSize: 15
+isEnemy: false
+buildSpeed: 1.35
+drag: 0.6
+groundLayer: 63
+name: Rapid
+description: bob
+health: 2330
+armor: 7
+mineSpeed: 2.25
+mineTier: 2
+mineFloor: true
+mineWalls: true
+itemCapacity: 120
+alwaysUnlocked: true
+commands: [move, repair, rebuild, assist, mine]
+outlineColor: 00000000
+abilities: [
+      {
+    type: ShieldArcAbility
+    regen: 0.15
+    cooldown: 6000
+    max: 150
+    radius: 17.5
+    width: 3
+    angle: 150
+    whenShooting: true
+  }
+]
+weapons: [
+  {
+    name: 12-006-UNIT-Rapid-weapon
+    x: 1
+    y: 0
+    mirror: true
+    continuous: false
+    top: false
+    shootCone: 120
+    alternate: false
+    alwaysContinuous: false
+    ejectEffect: none
+    shootSound: shootAtrax
+    shootSoundVolume: 5
+    shootY: 6.35
+    shootX: 7
+    reload: 80
+    shoot: {
+      shots: 3
+      shotDelay: 10
+    }
+    bullet: {
+      speed: 15
+      damage: 39
+      collidesTeam: true
+      healPercent: 8
+      width: 10
+      height: 11
+      type: basicBulletType
+      lifetime: 15
+      homingPower: 0.09
+      trailEffect: disperseTrail
+      trailChance: 0.6
+      trailLength: 5
+      buildingDamageMultiplier: 1
+      pierceArmor: false
+      hitEffect: none
+      pierceCap: 1
+      despawnEffect: disperseTrail
+      backColor: 84F491
+      frontColor: 84F491
+      lightColor: ababab
+      trailColor: 84F491
+      trailRotation: true
+      hitColor: 84F491
+      intervalBullets: 1
+    bulletInterval: 7
+    intervalRandomSpread: 0
+    intervalSpread: 15
+             intervalBullet: {
+ type: ShrapnelBulletType
+ length: 62
+ damage: 14
+ hitColor: 84F491
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+ collidesTeam: true
+      healPercent: 1
+ toColor: 84F491
+ backColor: 84F491
+      frontColor: 84F491
+      lightColor: ababab
+      trailColor: 84F491
+      }
+      fragBullets: 2
+      fragRandomSpread: 0
+      fragSpread: 25
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+       type: ShrapnelBulletType
+ length: 42
+ damage: 17
+ hitColor: 84F491
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+ toColor: 84F491
+ backColor: 84F491
+ collidesTeam: true
+      healPercent: 1.25
+      frontColor: 84F491
+      lightColor: ababab
+      trailColor: 84F491
+      }
+    }
+  }
+    {
+    type: RepairBeamWeapon
+    name: 12-006-UNIT-Rapid-center-turret
+    x: 0
+    y: -2.9
+    baseRotation: 0
+    shootCone: 90
+    rotationLimit: 25
+    mirror: false
+    rotate: true
+    beamWidth: 1
+    repairSpeed: 1.8
+    bullet: {
+     maxRange: 110
+    }
+  }
+]
