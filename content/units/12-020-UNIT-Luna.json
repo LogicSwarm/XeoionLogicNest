@@ -79,7 +79,7 @@ color: ffffff4a
     recoil: 3.75
     bullet: {
       speed: 8
-      collidesAir: false
+      collidesAir: true
       width: 10
       height: 11
       type: basicBulletType
