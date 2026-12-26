@@ -2,7 +2,7 @@ type: PowerTurret
 name: Protector
 description: Fires a deployable mine that attacks enemies
 shootSound: shootArtillerySmall
-shootSoundVolume: 0.85
+shootSoundVolume: 2.25
 playerControllable: false
 shootType: {
 spawnUnit: 12-000-HIDDEN-UNIT-mine
