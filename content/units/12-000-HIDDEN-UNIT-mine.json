@@ -24,7 +24,7 @@ weapons: [
     baseRotation: 90
     rotationLimit: 45
 shootSound: shootLocus
-shootStatus: unmoving
+shootStatus: slow
     reload: 40
     bullet: {
     type: RailBulletType
@@ -48,7 +48,7 @@ shootStatus: unmoving
 baseRotation: 0
 rotationLimit: 45
 shootSound: shootLocus
-shootStatus: unmoving
+shootStatus: slow
     reload: 40
     bullet: {
     type: RailBulletType
@@ -72,7 +72,7 @@ shootStatus: unmoving
 baseRotation: 180
 rotationLimit: 45
 shootSound: shootLocus
-shootStatus: unmoving
+shootStatus: slow
     reload: 40
     bullet: {
     type: RailBulletType
