@@ -1,0 +1,79 @@
+type: PowerTurret
+name: Protector
+description: Fires a deployable mine that attacks enemies
+shootSound: shootArtillerySmall
+shootSoundVolume: 0.85
+shootType: {
+spawnUnit: 12-000-HIDDEN-UNIT-mine
+}
+drawer: {
+type: DrawTurret
+  basePrefix: support-
+  parts: [
+    {
+    type: RegionPart
+    suffix: "-pusher"
+    under: true
+    moveY: 4
+    moveX: 0
+moveRot: 0
+progress: recoil
+mirror: false
+}
+{
+    type: RegionPart
+    suffix: "-arm"
+    under: true
+    moveY: 2
+    moveX: -3.25
+moveRot: 15
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-main"
+    under: true
+    moveY: -0.8
+    moveX: 0
+    heatProgress: warmup
+moveRot: -20
+progress: warmup
+mirror: true
+}
+{
+    type: RegionPart
+    suffix: "-holder"
+    heatProgress: warmup
+    under: true
+    moveY: 0.9
+    moveX: 0
+moveRot: 0
+progress: recoil
+mirror: false
+}
+    ]
+}
+category: effect
+squareSprite: false
+itemCapacity: 25
+requirements: [
+  11-004-ITEM-zinc/50
+  11-001-ITEM-celadonite/110
+  11-002-ITEM-iolite/60
+  silicon/35
+]
+shootY: 0.5
+size: 2
+reload: 300
+recoil: 1.35
+range: 230
+scaledHealth: 85
+rotateSpeed: 1.9
+outlineColor: 0A0C16
+velocityRnd: 0
+inaccuracy: 0
+researchCostMultiplier: 0.5
+consumes: {
+    power: 2
+}
