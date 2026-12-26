@@ -1,0 +1,151 @@
+type: missile
+trailColor: e88a75
+template: MissileUnitType
+useUnitCap: false
+engineColor: 00000000
+engineSize: 0
+speed: 3
+lifetime: 500
+faceTarget: true
+rotateSpeed: 8
+outlineColor: 0A0C1600
+engineLayer: 0
+shadowElevation: 0.185
+health: 10
+lowAltitude: true
+drawCell: false
+hidden: true  
+weapons: [
+  {
+    x: 2
+    y: 0
+    mirror: true
+    rotate: false
+    baseRotation: 90
+    rotationLimit: 45
+shootSound: shootLocus
+shootStatus: unmoving
+    reload: 40
+    bullet: {
+    type: RailBulletType
+ length: 60
+ damage: 45
+ hitColor: E88A75
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+    }
+  } 
+    {
+    x: 0
+    y: 2
+    mirror: false
+    rotate: false
+baseRotation: 0
+rotationLimit: 45
+shootSound: shootLocus
+shootStatus: unmoving
+    reload: 40
+    bullet: {
+    type: RailBulletType
+ length: 60
+ damage: 45
+ hitColor: E88A75
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+    }
+  } 
+      {
+    x: 0
+    y: -2
+    mirror: false
+    rotate: false
+baseRotation: 180
+rotationLimit: 45
+shootSound: shootLocus
+shootStatus: unmoving
+    reload: 40
+    bullet: {
+    type: RailBulletType
+ length: 60
+ damage: 45
+ hitColor: E88A75
+ pierceDamageFactor: 0.8
+ hitEffect: hitBulletColor
+ endEffect: hitBulletColor
+ smokeEffect: colorSpark
+ pierceEffect: colorSpark
+ pointEffect: colorSpark
+ lineEffect: railTrail
+    }
+  } 
+]
+parts: [
+  {
+    type: HoverPart
+    x: 0
+    y: 0
+    mirror: false
+    radius: 9
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    sides: 4
+    color: e88a75
+  }
+    {
+    type: HoverPart
+    x: 0
+    y: 0
+    mirror: false
+    radius: 6.5
+    phase: 90
+    stroke: 2
+    layerOffset: -0.001
+    sides: 4
+    rotation: 45
+    color: e88a75
+  }
+    {
+    type: FlarePart
+        progress: life
+        radius: 0
+        radiusTo: 10
+        stroke: 3
+        rotation: 45
+        y: 0
+        followRotation: true
+        color1: e88a75
+    }
+]
+abilities: [
+      {
+    type: ShieldArcAbility
+    regen: 0.4
+    cooldown: 700
+    max: 50
+    radius: 18
+    width: 10
+    angle: 365
+    whenShooting: false
+  }
+        {
+    type: ShieldArcAbility
+    regen: 0.1
+    cooldown: 7000
+    max: 30
+    radius: 25
+    width: 10
+    angle: 90
+    whenShooting: false
+  }
+]
