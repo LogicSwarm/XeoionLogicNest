@@ -3,6 +3,7 @@ name: Protector
 description: Fires a deployable mine that attacks enemies
 shootSound: shootArtillerySmall
 shootSoundVolume: 0.85
+playerControllable: false
 shootType: {
 spawnUnit: 12-000-HIDDEN-UNIT-mine
 }
@@ -60,20 +61,20 @@ itemCapacity: 25
 requirements: [
   11-004-ITEM-zinc/50
   11-001-ITEM-celadonite/110
-  11-002-ITEM-iolite/60
+  11-002-ITEM-grapthite/25
   silicon/35
 ]
 shootY: 0.5
 size: 2
-reload: 300
+reload: 150
 recoil: 1.35
 range: 230
 scaledHealth: 85
 rotateSpeed: 1.9
 outlineColor: 0A0C16
-velocityRnd: 0
-inaccuracy: 0
+velocityRnd: 5
+inaccuracy: 10
 researchCostMultiplier: 0.5
 consumes: {
-    power: 2
+    power: 2.25
 }
