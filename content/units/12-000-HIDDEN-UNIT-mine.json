@@ -5,30 +5,35 @@ useUnitCap: false
 engineColor: 00000000
 engineSize: 0
 speed: 3
-lifetime: 500
+lifetime: 325
 faceTarget: true
 rotateSpeed: 8
+hitSize: 5
 outlineColor: 0A0C1600
 engineLayer: 0
-shadowElevation: 0.185
-health: 10
+shadowElevation: 0.1
+health: 60
+range: 1
+armor: 2
 lowAltitude: true
 drawCell: false
 hidden: true  
 weapons: [
   {
+    name: 12-001-UNIT-Xeomax-air
     x: 2
     y: 0
     mirror: true
-    rotate: false
+    rotate: true
+    alternate: false
     baseRotation: 90
     rotationLimit: 45
 shootSound: shootLocus
-shootStatus: slow
+shootStatus: unmoving
     reload: 40
     bullet: {
     type: RailBulletType
- length: 60
+ length: 70
  damage: 45
  hitColor: E88A75
  pierceDamageFactor: 0.8
@@ -37,22 +42,25 @@ shootStatus: slow
  smokeEffect: colorSpark
  pierceEffect: colorSpark
  pointEffect: colorSpark
- lineEffect: railTrail
+ lineEffect: disperseTrail
+   status: slow
+      statusDuration: 150
     }
   } 
     {
+      name: 12-001-UNIT-Xeomax-air
     x: 0
     y: 2
     mirror: false
-    rotate: false
+    rotate: true
 baseRotation: 0
 rotationLimit: 45
 shootSound: shootLocus
-shootStatus: slow
+shootStatus: unmoving
     reload: 40
     bullet: {
     type: RailBulletType
- length: 60
+ length: 70
  damage: 45
  hitColor: E88A75
  pierceDamageFactor: 0.8
@@ -61,22 +69,25 @@ shootStatus: slow
  smokeEffect: colorSpark
  pierceEffect: colorSpark
  pointEffect: colorSpark
- lineEffect: railTrail
+ lineEffect: disperseTrail
+  status: slow
+      statusDuration: 75
     }
   } 
       {
+        name: 12-001-UNIT-Xeomax-air
     x: 0
     y: -2
     mirror: false
-    rotate: false
+    rotate: true
 baseRotation: 180
 rotationLimit: 45
 shootSound: shootLocus
-shootStatus: slow
+shootStatus: unmoving
     reload: 40
     bullet: {
     type: RailBulletType
- length: 60
+ length: 70
  damage: 45
  hitColor: E88A75
  pierceDamageFactor: 0.8
@@ -85,7 +96,35 @@ shootStatus: slow
  smokeEffect: colorSpark
  pierceEffect: colorSpark
  pointEffect: colorSpark
- lineEffect: railTrail
+ lineEffect: disperseTrail
+   status: slow
+      statusDuration: 75
+    }
+  } 
+    {
+    reload: 1
+    shake: 0
+    shootOnDeath: true
+    mirror: true
+    killShooter: false
+    shootCone: 360
+    shake: 1
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 20
+      splashDamageRadius: 20
+      lightning: 2
+      lightningLength: 7
+      lightningColor: E88A75
+      lightningDamage: 8
+      color: E88A75
+      backColor: E88A75
+      frontColor: E88A75
+      lightColor: ababab
+      trailColor: E88A75
+      hitColor: E88A75
+        status: slow
+      statusDuration: 75
     }
   } 
 ]
@@ -107,7 +146,7 @@ parts: [
     x: 0
     y: 0
     mirror: false
-    radius: 6.5
+    radius: 5
     phase: 90
     stroke: 2
     layerOffset: -0.001
@@ -118,34 +157,12 @@ parts: [
     {
     type: FlarePart
         progress: life
-        radius: 0
-        radiusTo: 10
+        radius: 12
+        radiusTo: 0
         stroke: 3
         rotation: 45
         y: 0
         followRotation: true
         color1: e88a75
     }
-]
-abilities: [
-      {
-    type: ShieldArcAbility
-    regen: 0.4
-    cooldown: 700
-    max: 50
-    radius: 18
-    width: 10
-    angle: 365
-    whenShooting: false
-  }
-        {
-    type: ShieldArcAbility
-    regen: 0.1
-    cooldown: 7000
-    max: 30
-    radius: 25
-    width: 10
-    angle: 90
-    whenShooting: false
-  }
 ]
