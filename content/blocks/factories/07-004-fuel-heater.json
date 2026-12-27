@@ -37,12 +37,28 @@ type: DrawDefault
 {
     type: DrawRegion
     suffix: -rotator
-    rotateSpeed: -12 
+    rotateSpeed: 0 
     rotation: 0
+}
+{
+  type: DrawCircles
+  color: d4f0ff
+  strokeMax: 0.25
+  radius: 4
+  amount: 2
 }
 {
     type: DrawRegion
     suffix: -hight
+}
+{
+  type: DrawParticles
+  color: d4f0ff
+  alpha: 0.6
+                particleSize: 4
+                particles: 10
+                particleRad: 12
+                particleLife: 140
 }
 {
     type: DrawHeatOutput
