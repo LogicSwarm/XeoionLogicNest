@@ -1,5 +1,5 @@
 type: MultiCrafter
-name: "Fuel Heater"
+name: "Propellant Burner"
 description: "Uses Slag or Hydrogen to make heat, hydrogen being the stronger fuel."
 squareSprite: false
 requirements: [
@@ -42,8 +42,8 @@ type: DrawDefault
 }
 {
   type: DrawCircles
-  color: d4f0ff
-  strokeMax: 0.25
+  color: ffffff67
+  strokeMax: 0.5
   radius: 4
   amount: 2
 }
@@ -53,10 +53,10 @@ type: DrawDefault
 }
 {
   type: DrawParticles
-  color: d4f0ff
+  color: dcdcdd88
   alpha: 0.6
-                particleSize: 4
-                particles: 10
+                particleSize: 3
+                particles: 12
                 particleRad: 12
                 particleLife: 140
 }
@@ -89,6 +89,7 @@ jsonRecipes: [
       heat: 10
     }
   craftTime: 60
+  craftEffect: surgeCruciSmoke
   alwaysUnlocked: true 
 }
   {
@@ -103,6 +104,7 @@ jsonRecipes: [
       heat: 15
     }
   craftTime: 60
+  craftEffect: pulverizeMedium
   alwaysUnlocked: true 
 }
 ]
