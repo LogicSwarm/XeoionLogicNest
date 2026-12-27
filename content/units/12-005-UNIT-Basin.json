@@ -57,7 +57,9 @@ weapons: [
     y: 1
     mirror: true
     continuous: false
+    under: true
     top: false
+    layerOffset: -0.001
     alwaysContinuous: false
     ejectEffect: none
     shootSound: shootHorizon
