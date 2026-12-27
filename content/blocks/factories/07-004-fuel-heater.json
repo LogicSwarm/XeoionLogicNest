@@ -1,5 +1,5 @@
 type: MultiCrafter
-name: "Fuel Burner"
+name: "Fuel Heater"
 description: "Uses Slag or Hydrogen to make heat, hydrogen being the stronger fuel."
 squareSprite: false
 requirements: [
