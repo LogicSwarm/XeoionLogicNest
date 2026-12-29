@@ -1,0 +1,47 @@
+type: HeatCrafter
+name: "Tungsten Refiner"
+description: "Uses heat and power to upgrade wolframite into tungsten."
+size: 3
+itemCapacity: 50
+health: 375
+squareSprite: false
+requirements: [
+  11-001-ITEM-celadonite/160
+  11-002-ITEM-iolite/140
+  11-003-ITEM-wolfram/20
+  silicon/25
+]
+category: "crafting"
+craftEffect: surgeCruciSmoke
+outputItem: tungsten/1
+craftTime: 50
+heatRequirement: 16
+hasPower: true
+hasLiquids: false
+ambientSound: loopSmelter
+maxEfficiency: 1.25
+ambientSoundVolume: 0.075
+consumes: {
+    items: [
+    11-003-ITEM-wolfram/1 
+    ]
+    power: 1.25
+}
+drawer: [
+    {
+        type: DrawMulti
+    }
+{
+    type: DrawRegion
+    suffix: -bottom
+}
+{
+    type: DrawCrucibleFlame
+}
+{
+type: DrawDefault
+}
+{
+ type: DrawHeatInput
+}
+]
