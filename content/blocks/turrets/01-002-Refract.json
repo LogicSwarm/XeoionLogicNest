@@ -121,6 +121,52 @@ ammoTypes: {
       }
      }
     }
+         tungsten: { 
+         reloadMultiplier: 4
+        rangeChange: 41
+        ammoMultiplier: 3
+        lifetime: 0.25
+        damage: 26
+        speed: 0.5
+        status: blasted
+      statusDuration: 80
+      width: 0
+      height: 0
+      hitEffect: hitBulletColor
+      hitColor: 768a9a
+        fragBullets: 3
+      fragRandomSpread: 15
+      fragSpread: 2.5
+      fragOnHit: true
+      fragOnAbsorb: true
+      fragBullet: {
+      speed: 10
+      damage: 30
+      width: 11
+      height: 13
+      type: basicBulletType
+      sprite: large-bomb
+      lifetime: 35
+      trailEffect: disperseTrail
+      trailChance: 0.3
+      trailLength: 8
+      pierceArmor: false
+      pierceCap: 1
+      despawnEffect: hitBulletColor
+      backColor: 768a9a
+      status: blasted
+      homingDelay: 4.55
+      homingPower: 0.01
+      hitEffect: hitBulletColor
+      statusDuration: 80
+      frontColor: fbfbfb
+      lightColor: ababab
+      trailColor: 768a9a
+      hitColor: 768a9a
+      trailRotation: true
+      spin: 3.5
+      }
+    }
 }
 drawer: {
 type: DrawTurret
@@ -238,7 +284,7 @@ range: 280
 scaledHealth: 135
 rotateSpeed: 2.35
 outlineColor: 0A0C16
-velocityRnd: 0.15
+velocityRnd: 0
 consumes: {
     power: 2
 }
